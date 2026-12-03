@@ -1,5 +1,5 @@
 {
-    "last_serial": 1161,
+    "last_serial": 1167,
     "papers": {
         "1": {
             "id": "1",
@@ -8125,6 +8125,48 @@
             "path": "Current Affairs/October 2026/October 2026 2_EA_25Q.txt",
             "download_url": "https://raw.githubusercontent.com/susankar-2003/exam-database/main/Current%20Affairs/October%202026/October%202026%202_EA_25Q.txt",
             "hash": "a405d334b6f8ca3a8093334ae25ac4b8"
+        },
+        "1162": {
+            "id": "1162",
+            "name": "New Appointment 2026.txt",
+            "path": "Current Affairs/Topic Wise/New Appointment 2026.txt",
+            "download_url": "https://raw.githubusercontent.com/susankar-2003/exam-database/main/Current%20Affairs/Topic%20Wise/New%20Appointment%202026.txt",
+            "hash": "82277cd079839d7dccfccb7c4317b655"
+        },
+        "1163": {
+            "id": "1163",
+            "name": "Major National and International Events.txt",
+            "path": "Current Affairs/Topic Wise/Major National and International Events.txt",
+            "download_url": "https://raw.githubusercontent.com/susankar-2003/exam-database/main/Current%20Affairs/Topic%20Wise/Major%20National%20and%20International%20Events.txt",
+            "hash": "6da2e72842691e37e847de99dc724f8d"
+        },
+        "1164": {
+            "id": "1164",
+            "name": "AWARDS & HONOURS.txt",
+            "path": "Current Affairs/Topic Wise/AWARDS & HONOURS.txt",
+            "download_url": "https://raw.githubusercontent.com/susankar-2003/exam-database/main/Current%20Affairs/Topic%20Wise/AWARDS%20%26%20HONOURS.txt",
+            "hash": "f3b2b85d073a4a8fd62a105afa583bd7"
+        },
+        "1165": {
+            "id": "1165",
+            "name": "INDEX & RANKING CURRENT AFFAIRS 2026.txt",
+            "path": "Current Affairs/Topic Wise/INDEX & RANKING CURRENT AFFAIRS 2026.txt",
+            "download_url": "https://raw.githubusercontent.com/susankar-2003/exam-database/main/Current%20Affairs/Topic%20Wise/INDEX%20%26%20RANKING%20CURRENT%20AFFAIRS%202026.txt",
+            "hash": "ecfcbe733c92174f6bd721d228b27e80"
+        },
+        "1166": {
+            "id": "1166",
+            "name": "INTERNATIONAL SUMMITS 2026.txt",
+            "path": "Current Affairs/Topic Wise/INTERNATIONAL SUMMITS 2026.txt",
+            "download_url": "https://raw.githubusercontent.com/susankar-2003/exam-database/main/Current%20Affairs/Topic%20Wise/INTERNATIONAL%20SUMMITS%202026.txt",
+            "hash": "876a9be5aca353149a45fb7b4aeae65c"
+        },
+        "1167": {
+            "id": "1167",
+            "name": "GI Tags.txt",
+            "path": "Current Affairs/Topic Wise/GI Tags.txt",
+            "download_url": "https://raw.githubusercontent.com/susankar-2003/exam-database/main/Current%20Affairs/Topic%20Wise/GI%20Tags.txt",
+            "hash": "75714a36cb80116120c03cb21a0e4c29"
         }
     }
 }

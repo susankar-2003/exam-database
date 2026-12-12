@@ -1,179 +1,160 @@
-1. Who presented the Union Budget for the financial year 2026–27 in Parliament on February 1, 2026?
-
-২০২৬ চনৰ ১ ফেব্ৰুৱাৰীত সংসদত ২০২৬-২৭ বিত্তীয় বৰ্ষৰ কেন্দ্ৰীয় বাজেট কোনে উত্থাপন কৰিছিল?
-A) Rajnath Singh / ৰাজনাথ সিং
-B) Nirmala Sitharaman / নিৰ্মলা সীতাৰমণ
-C) Amit Shah / অমিত শ্বাহ
-D) Piyush Goyal / পিযুষ গোৱেল
-Ans: B
-
-2. What is the name of India's national counter-terrorism policy launched in February 2026?
-
-২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত মুকলি কৰা ভাৰতৰ ৰাষ্ট্ৰীয় সন্ত্ৰাসবাদ বিৰোধী নীতিৰ নাম কি?
-A) PRAHAAR / প্ৰহাৰ
-B) SURAKSHA / সুৰক্ষা
-C) VIKAS / বিকাশ
-D) RAKSHAK / ৰক্ষক
+1. In February 2026, which Indian conglomerate partnered with OpenAI to establish a large-scale AI data centre in India?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত ভাৰতত বৃহৎ পৰিসৰৰ এ.আই. ডাটা চেণ্টাৰ স্থাপন কৰিবলৈ কোনটো ভাৰতীয় উদ্যোগ গোষ্ঠীয়ে OpenAI-ৰ সৈতে অংশীদাৰিত্ব কৰিছিল?
+A) Tata Group / টাটা গ্ৰুপ
+B) Adani Group / আদানী গ্ৰুপ
+C) Mahindra Group / মহিন্দ্ৰা গ্ৰুপ
+D) Birla Group / বিৰলা গ্ৰুপ
 Ans: A
 
-3. Which former Indian cricketer was appointed as the UN Global Road Safety Champion in February 2026?
-
-২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত কোনগৰাকী প্ৰাক্তন ভাৰতীয় ক্ৰিকেটাৰক ৰাষ্ট্ৰসংঘৰ বিশ্ব পথ সুৰক্ষা চেম্পিয়ন (UN Global Road Safety Champion) হিচাপে নিযুক্তি দিয়া হয়?
-A) Rahul Dravid / ৰাহুল দ্ৰাবিড়
-B) Sachin Tendulkar / শচীন টেণ্ডুলকাৰ
-C) Sourav Ganguly / সৌৰভ গাঙ্গুলী
-D) Kapil Dev / কপিল দেৱ
-Ans: B
-
-4. What is the new GDP base year adopted by the Ministry of Statistics and Programme Implementation (MoSPI) in 2026?
-
-পৰিসংখ্যা আৰু কাৰ্যসূচী ৰূপায়ণ মন্ত্ৰালয়ে (MoSPI) ২০২৬ চনত গ্ৰহণ কৰা নতুন জিডিপি (GDP) ভিত্তি বছৰ কিমান?
-A) 2017–18
-B) 2020–21
-C) 2022–23
-D) 2024–25
-Ans: C
-
-5. What is the name of the new AI image generation model launched by Google in February 2026?
-
-২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত গুগলে (Google) মুকলি কৰা নতুন কৃত্ৰিম বুদ্ধিমত্তা (AI) ছবি সৃষ্টি কৰা মডেলটোৰ নাম কি?
-A) Imagen 3
-B) Nano Banana
-C) Gemini Vision 2
-D) DALL-E Mini
-Ans: B
-
-6. Under which National Waterway was a major inland waterways infrastructure project inaugurated in Assam in February 2026?
-
-২০২৬ চনৰ ফেব্ৰুৱাৰীত অসমত কোনটো ৰাষ্ট্ৰীয় জলপথৰ (National Waterways) অধীনত বৃহৎ অভ্যন্তৰীণ জলপথ আন্তঃগাঁথনি প্ৰকল্প উদ্বোধন কৰা হয়?
-A) National Waterway-1 / ৰাষ্ট্ৰীয় জলপথ-১
-B) National Waterway-2 / ৰাষ্ট্ৰীয় জলপথ-২
-C) National Waterway-5 / ৰাষ্ট্ৰীয় জলপথ-৫
-D) National Waterway-16 / ৰাষ্ট্ৰীয় জলপথ-১৬
-Ans: B
-
-7. What was the name of the military operation launched by the Pakistan Army against Afghanistan in February 2026 during border conflicts?
-
-সীমান্ত সংঘাতৰ সময়ত ২০২৬ চনৰ ফেব্ৰুৱাৰীত পাকিস্তানৰ সেনা বাহিনীয়ে আফগানিস্তানৰ বিৰুদ্ধে চলোৱা সামৰিক অভিযানৰ নাম কি?
-A) Operation Zarb-e-Azb / অপাৰেচন জৰ্ব-ই-আজব
-B) Operation Ghazab Lil Haq / অপাৰেচন গজৱ লিিল হক
-C) Operation Khyber / অপাৰেচন খাইবাৰ
-D) Operation Badr / অপাৰেচন বদৰ
-Ans: B
-
-8. In which state was the 16th edition of the joint military exercise 'VAJRA PRAHAR 2026' between India and the USA held?
-
-ভাৰত আৰু আমেৰিকাৰ যৌথ সামৰিক কুচকাৱাজ 'বজ্ৰ প্ৰহাৰ ২০২৬' (VAJRA PRAHAR) ৰ ১৬ সংখ্যক সংস্কৰণ কোনখন ৰাজ্যত অনুষ্ঠিত হয়?
-A) Rajasthan / ৰাজস্থান
-B) Himachal Pradesh / হিমাচল প্ৰদেশ
-C) Uttarakhand / উত্তৰাখণ্ড
-D) Punjab / পঞ্জাব
-Ans: B
-
-9. Who took charge as the Prime Minister of the Netherlands in February 2026?
-
-২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত নেদাৰলেণ্ডৰ প্ৰধানমন্ত্ৰী হিচাপে কোনে কাৰ্যভাৰ গ্ৰহণ কৰে?
-A) Mark Rutte / মাৰ্ক ৰুটে
-B) Rob Jetten / ৰব জেটেন
-C) Geert Wilders / গীয়ৰ্ট ৱাইল্ডাৰ্ছ
-D) Dick Schoof / ডিক স্কুফ
-Ans: B
-
-10. The treaty regarding sovereignty over the Chagos Islands, discussed in February 2026, was negotiated between the UK and which country?
-
-২০২৬ চনৰ ফেব্ৰুৱাৰীত চৰ্চালৈ অহা ‘চাগোছ দ্বীপপুঞ্জ’ (Chagos Islands) সাৰ্বভৌমত্বৰ চুক্তিখন যুক্তৰাজ্য (UK) আৰু কোনখন দেশৰ মাজত আলোচনা হৈছিল?
-A) Maldives / মালদ্বীপ
-B) Mauritius / মৰিছাছ
-C) Seychelles / ছেচেলছ
-D) Sri Lanka / শ্ৰীলংকা
-Ans: B
-
-11. In February 2026, which Indian state decided to grant 3% reservation to Tea Garden Tribes and Adivasis?
-
-২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত কোনখন ভাৰতীয় ৰাজ্যই চাহ জনগোষ্ঠী আৰু আদিবাসীসকলৰ বাবে ৩% সংৰক্ষণৰ সিদ্ধান্ত গ্ৰহণ কৰে?
-A) West Bengal / পশ্চিম বংগ
-B) Assam / অসম
-C) Odisha / ওড়িশা
-D) Jharkhand / ঝাৰখণ্ড
-Ans: B
-
-12. What percentage of tax devolution to states has been retained by the 16th Finance Commission for the period 2026–31?
-
-ষোড়শ বিত্ত আয়োগে ২০২৬-৩১ বৰ্ষৰ বাবে ৰাজ্যসমূহক কৰ হস্তান্তৰৰ (Tax Devolution) কিমান শতাংশ বাহাল ৰাখিছে?
-A) 40%
-B) 41%
-C) 42%
-D) 45%
-Ans: B
-
-13. India signed an agreement related to SpaceX's 'Starlink' satellite internet service with which country?
-
-ভাৰতে কোনখন দেশৰ সৈতে স্পেচ-এক্সৰ (SpaceX) 'ষ্টাৰলিংক' উপগ্ৰহ ইণ্টাৰনেট পৰিসেৱা সম্পৰ্কীয় চুক্তি স্বাক্ষৰ কৰিছে?
-A) Greece / গ্ৰীচ
-B) USA / আমেৰিকা
-C) France / ফ্ৰান্স
-D) Japan / জাপান
+2. What AI investment figure in India was announced by Reliance in February 2026 to build sovereign compute power?
+সাৰ্বভৌম কম্পিউট ক্ষমতা (sovereign compute power) গঢ়ি তুলিবলৈ ২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত ৰিলায়েন্সে ভাৰতত কিমান এ.আই. বিনিয়োগৰ কথা ঘোষণা কৰিছিল?
+A) ₹10 Trillion / ₹১০ ট্ৰিলিয়ন টকা
+B) ₹5 Trillion / ₹৫ ট্ৰিলিয়ন টকা
+C) ₹2 Trillion / ₹২ ট্ৰিলিয়ন টকা
+D) ₹1 Trillion / ₹১ ট্ৰিলিয়ন টকা
 Ans: A
 
-14. Where was the 6th 'Khelo India Winter Games' held in February 2026?
-
-২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত ষষ্ঠ 'খেলো ইণ্ডিয়া উইণ্টাৰ গেমছ' (Khelo India Winter Games) ক'ত অনুষ্ঠিত হয়?
-A) Leh, Ladakh / লেহ, লাডাখ
-B) Gulmarg, Jammu & Kashmir / গুলমাৰ্গ, জম্মু আৰু কাশ্মীৰ
-C) Shimla, Himachal Pradesh / শিমলা, হিমাচল প্ৰদেশ
-D) Auli, Uttarakhand / অউলী, উত্তৰাখণ্ড
-Ans: B
-
-15. What is the name of the Indian film that won the award for Best Children & Family Film at the 2026 BAFTA Awards?
-
-২০২৬ চনৰ বাফটা (BAFTA) বঁটাত শ্ৰেষ্ঠ শিশু আৰু পাৰিবাৰিক ছবিৰ বঁটা লাভ কৰা ভাৰতীয় ছবিখনৰ নাম কি?
-A) All We Imagine as Light / অল উই ইমেজিন এজ লাইট
-B) Boong / বুং
-C) The Goat Life / দ্য গোট লাইফ
-D) Home Before Dark / হোম বিফোৰ ডাৰ্ক
-Ans: B
-
-16. The police of which state launched 'Operation Crackdown' to tackle 'mule bank accounts' used in cyber frauds?
-
-চাইবাৰ প্ৰৱঞ্চনাত ব্যৱহৃত 'মিউল বেংক একাউণ্ট' ৰোধ কৰিবলৈ কোনখন ৰাজ্যৰ আৰক্ষীয়ে 'অপাৰেচন ক্ৰেকডাউন' (Operation Crackdown) আৰম্ভ কৰে?
-A) Karnataka / কৰ্ণাটক
-B) Telangana / তেলেংগানা
+3. Which Indian state saw Waaree Energies announce plans in February 2026 for India's largest battery gigafactory?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত ৱাৰী এনাৰ্জিজে (Waaree Energies) ভাৰতৰ বৃহত্তম বেটাৰী গিগাফেক্টৰী স্থাপনৰ পৰিকল্পনা কোনখন ৰাজ্যত ঘোষণা কৰিছিল?
+A) Andhra Pradesh / অন্ধ্ৰ প্ৰদেশ
+B) Gujarat / গুজৰাট
 C) Maharashtra / মহাৰাষ্ট্ৰ
-D) Kerala / কেৰালা
+D) Rajasthan / ৰাজস্থান
+Ans: A
+
+4. Which wallet service did NPCI extend at the India AI Impact Summit 2026 in February 2026?
+ফেব্ৰুৱাৰী ২০২৬-ৰ ইণ্ডিয়া এ.আই. ইমপেক্ট ছামিট ২০২৬-ত NPCI-য়ে কোনটো ৱালেট সেৱা সম্প্ৰসাৰিত কৰিছিল?
+A) 'UPI One World' / 'ইউ.পি.আই. ৱান ৱৰ্ল্ড'
+B) 'UPI Global Pay'
+C) 'Bharat Wallet Lite'
+D) 'RuPay Travel Card'
+Ans: A
+
+5. Who was appointed as MD & CEO of Slice Small Finance Bank in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত স্লাইছ স্মল ফাইনেন্স বেংকৰ (Slice Small Finance Bank) এম.ডি. আৰু চি.ই.অ'. হিচাপে কাক নিযুক্তি দিয়া হৈছিল?
+A) Rajan Bajaj / ৰাজন বাজাজ
+B) Satish Kumar Gupta / সতীশ কুমাৰ গুপ্তা
+C) Pankaj Sharma / পংকজ শৰ্মা
+D) Rajiv Anand / ৰাজীৱ আনন্দ
+Ans: A
+
+6. Who became PSPCL's first woman Director (Commercial), reported in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত প্ৰকাশিত বাতৰি অনুসৰি, PSPCL-ৰ প্ৰথমগৰাকী মহিলা সঞ্চালক (বাণিজ্যিক) কোন হৈছিল?
+A) Harsharan Kaur Trehan / হৰশৰণ কৌৰ ত্ৰেহান
+B) Gurpreet Kaur / গুৰপ্ৰীত কৌৰ
+C) Manpreet Gill / মনপ্ৰীত গিল
+D) Simranjit Kaur / ছিমৰঞ্জিত কৌৰ
+Ans: A
+
+7. Which company surpassed Walmart in global revenue rankings in a business milestone reported in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত প্ৰকাশিত ব্যৱসায়িক বাতৰি অনুসৰি, ৰাজহৰ দৌৰত ৱালমাৰ্টক (Walmart) অতিক্ৰম কৰি কোনটো প্ৰতিষ্ঠানে শীৰ্ষস্থান লাভ কৰিছিল?
+A) Amazon / আমাজন
+B) Apple / আপেল
+C) Microsoft / মাইক্ৰ'ছফ্ট
+D) Alphabet / আলফাবেট
+Ans: A
+
+8. Which pension product combining retirement planning and healthcare security was launched by ICICI in February 2026?
+অৱসৰ পৰিকল্পনা আৰু স্বাস্থ্য সুৰক্ষাৰ সংমিশ্ৰণত ২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত ICICI-য়ে কোনটো পেন্সন আঁচনি মুকলি কৰিছিল?
+A) ICICI Swasthya Pension Scheme / আই.চি.আই.চি.আই. স্বাস্থ্য পেন্সন আঁচনি
+B) ICICI Jeevan Arogya Plan
+C) ICICI Raksha Pension
+D) ICICI Ayush Retirement Fund
+Ans: A
+
+9. Which two institutions signed an MoU in February 2026 to develop FinTech and international finance talent for IFSC?
+IFSC-ৰ বাবে ফিনটেক আৰু আন্তঃৰাষ্ট্ৰীয় বিত্তীয় প্ৰতিভা গঢ়ি তুলিবলৈ ২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত কোন দুটা প্ৰতিষ্ঠানে MoU স্বাক্ষৰ কৰিছিল?
+A) GIFT City and AJNIFM / গিফ্ট চিটি আৰু এ.জে.এন.আই.এফ.এম.
+B) SEBI and NSE
+C) RBI and IIM Ahmedabad
+D) SIDBI and NABARD
+Ans: A
+
+10. Which pipeline integration guidelines were cleared by PNGRB in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত PNGRB-য়ে কোনটো পাইপলাইন সংযোগ নিৰ্দেশনা (pipeline integration guidelines) অনুমোদন জনাইছিল?
+A) CBG Pipeline Integration Guidelines / চি.বি.জি. পাইপলাইন সংযোগ নিৰ্দেশনা
+B) Green Ammonia Pipeline Guidelines
+C) Offshore LNG Pipeline Rules
+D) Hydrogen Blending Grid Code
+Ans: A
+
+11. Which Indian educator won the Global Teacher Prize, reported in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত প্ৰকাশিত বাতৰি অনুসৰি, ভাৰতৰ কোনগৰাকী শিক্ষাবিদ/সমাজকৰ্মীয়ে গ্ল'বেল টিচাৰ প্ৰাইজ (Global Teacher Prize) লাভ কৰিছিল?
+A) Rouble Nagi / ৰুবল নাগি
+B) Ranjitsinh Disale / ৰঞ্জিতসিংহ দিছালে
+C) Anand Kumar / আনন্দ কুমাৰ
+D) Sonam Wangchuk / ছোনাম ৱাংচুক
+Ans: A
+
+12. How many BAFTA awards did the film 'One Battle After Another' win in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত অনুষ্ঠিত বাফটা বঁটাত 'ৱান বেটল আফটাৰ আনাদাৰ' (One Battle After Another) ছবিখনে কিমানটা বঁটা লাভ কৰিছিল?
+A) Four wins / চাৰিটা
+B) Six wins / ছটা
+C) Eight wins / আঠটা
+D) Three wins / তিনিটা
 Ans: B
 
-17. Which port became India's first port to achieve the IGBC Platinum rating in February 2026?
+13. Who authored the book on Sree Narayana Guru released by Vice-President C. P. Radhakrishnan in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত উপ-ৰাষ্ট্ৰপতি চি. পি. ৰাধাকৃষ্ণণে উন্মোচন কৰা শ্ৰী নাৰায়ণ গুৰুৰ ওপৰত লিখা গ্ৰন্থখনৰ লেখক কোন আছিল?
+A) Shashi Tharoor / শশী থাৰুৰ
+B) Ramachandra Guha / ৰামচন্দ্ৰ গুহা
+C) Vikram Seth / বিক্ৰম শেঠ
+D) Amish Tripathi / আমিষ ত্ৰিপাঠী
+Ans: A
 
-২০২৬ চনৰ ফেব্ৰুৱাৰীত ভাৰতৰ প্ৰথমটো IGBC প্লেটিনাম ৰেটিং প্ৰাপ্ত বন্দৰ হিচাপে পৰিগণিত হয় কোনটো?
-A) Jawaharlal Nehru Port / জৱাহৰলাল নেহৰু বন্দৰ
-B) V.O. Chidambaranar Port / ভি. ও. চিদাম্বৰনাৰ বন্দৰ
-C) Deendayal Port / দিনদয়াল বন্দৰ
-D) Visakhapatnam Port / বিশাখাপাটনাম বন্দৰ
+14. Which book on Atal Bihari Vajpayee was unveiled by Vice-President C. P. Radhakrishnan in New Delhi in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত নতুন দিল্লীত উপ-ৰাষ্ট্ৰপতি চি. পি. ৰাধাকৃষ্ণণে অটল বিহাৰী বাজপেয়ীৰ ওপৰত কোনখন গ্ৰন্থ উন্মোচন কৰিছিল?
+A) 'Atal Bihari Vajpayee: The Eternal Statesman' / 'অটল বিহাৰী বাজপেয়ী: দ্য ইটাৰনেল ষ্টেটছমেন'
+B) 'Atal: A Life in Politics'
+C) 'The Vajpayee Years'
+D) 'Atal Ji: Visionary of Bharat'
+Ans: A
+
+15. Renowned Bengali novelist Mani Shankar Mukhopadhyay (Shankar) passed away in February 2026 at what age?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত প্ৰখ্যাত বঙালী ঔপন্যাসিক মণি শংকৰ মুখোপাধ্যায়ৰ (শংকৰ) কিমান বছৰ বয়সত মৃত্যু হৈছিল?
+A) 85 / ৮৫
+B) 92 / ৯২
+C) 88 / ৮৮
+D) 96 / ৯৬
 Ans: B
 
-18. The famous 'Druzhba oil pipeline', whose oil supply was halted in February 2026, originates primarily from which country?
-
-২০২৬ চনৰ ফেব্ৰুৱাৰীত তৈল যোগান বন্ধ হোৱা বিখ্যাত ‘দ্ৰুজবা তৈল পাইপলাইন’ (Druzhba oil pipeline) মূলতঃ কোনখন দেশৰ পৰা আৰম্ভ হৈছে?
-A) Ukraine / ইউক্ৰেইন
-B) Russia / ৰাছিয়া
-C) Kazakhstan / কাজাখাস্তান
-D) Azerbaijan / আজাৰবাইজান
+16. Former Railway Minister and West Bengal politician Mukul Roy passed away in February 2026 at what age?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত প্ৰাক্তন ৰেল মন্ত্ৰী তথা পশ্চিমবংগৰ ৰাজনীতিবিদ মুকুল ৰয়ৰ কিমান বছৰ বয়সত মৃত্যু হৈছিল?
+A) 67 / ৬৭
+B) 71 / ৭১
+C) 75 / ৭৫
+D) 79 / ৭৯
 Ans: B
 
-19. In February 2026, the Cabinet of which state approved the construction of a new international airport in Sonepur?
+17. Which Lok Sabha MP from Shillong passed away in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত শ্বিলঙৰ কোনগৰাকী লোকসভা সাংসদৰ মৃত্যু হৈছিল?
+A) Ricky Andrew J. Syngkon / ৰিকি এণ্ড্ৰিউ জে. ছিংকন
+B) Vincent Pala / ভিনচেণ্ট পালা
+C) Agatha Sangma / আঘাথা চাংমা
+D) Saleng A. Sangma / চালেং এ. চাংমা
+Ans: A
 
-২০২৬ চনৰ ফেব্ৰুৱাৰীত কোনখন ৰাজ্যৰ কেবিনেটে সোণপুৰত (Sonepur) এটা নতুন আন্তঃৰাষ্ট্ৰীয় বিমানবন্দৰ নিৰ্মাণৰ অনুমোদন জনায়?
-A) Uttar Pradesh / উত্তৰ প্ৰদেশ
-B) Bihar / বিহাৰ
-C) Jharkhand / ঝাৰখণ্ড
-D) Odisha / ওড়িশা
-Ans: B
+18. Which major annual cultural festival in Agra ran from 17 to 27 February 2026 with the theme 'Vande Mataram Parampara evam Rashtragaurav'?
+১৭ ৰ পৰা ২৭ ফেব্ৰুৱাৰী ২০২৬ লৈকে আগ্ৰাত অনুষ্ঠিত কোনটো বাৰ্ষিক সাংস্কৃতিক মহোৎসৱৰ বিষয়বস্তু আছিল 'বন্দে মাতৰম পৰম্পৰা এৱম ৰাষ্ট্ৰগৌৰৱ'?
+A) Taj Mahotsav 2026 / তাজ মহোৎসৱ ২০২৬
+B) Ganga Mahotsav 2026 / গংগা মহোৎসৱ ২০২৬
+C) Kumbh Mela Cultural Fest
+D) Konark Dance Festival
+Ans: A
 
-20. Which country launched a €20 million project under the International Climate Initiative (IKI) to protect India's ecosystem?
+19. Which veteran Indian cueist won the inaugural Liber Win Champions Cup 2026 in Bengaluru in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত বেংগালুৰুত অনুষ্ঠিত প্ৰথম লিবাৰ ৱিন চেম্পিয়নছ কাপ (Liber Win Champions Cup) ২০২৬ ভাৰতৰ কোনগৰাকী বৰ্ষীয়ান কিউইষ্টে (cueist) জয় কৰিছিল?
+A) Pankaj Advani / পংকজ আদৱানী
+B) Geet Sethi / গীত শেঠী
+C) Aditya Mehta / আদিত্য মেহতা
+D) Sourav Kothari / সৌৰভ কোঠাৰী
+Ans: A
 
-ভাৰতৰ পৰিৱেশ তন্ত্ৰৰ সুৰক্ষাৰ বাবে 'আন্তঃৰাষ্ট্ৰীয় জলবায়ু উদ্যোগ' (IKI) ৰ অধীনত ২০ নিযুত ইউৰোৰ প্ৰকল্প মুকলি কৰা দেশখন কোন?
-A) France / ফ্ৰান্স
-B) Germany / জাৰ্মানী
-C) United Kingdom / যুক্তৰাজ্য
-D) Japan / জাপান
-Ans: B
+20. Which Indian women's cricket captain became the most-capped player in women's international cricket history in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত মহিলা আন্তঃৰাষ্ট্ৰীয় ক্ৰিকেট ইতিহাসত সৰ্বাধিক মেচ খেলা খেলুৱৈ হিচাপে কোনগৰাকী ভাৰতীয় মহিলা ক্ৰিকেট অধিনায়কে ইতিহাস ৰচনা কৰিছিল?
+A) Harmanpreet Kaur / হৰমনপ্ৰীত কৌৰ
+B) Smriti Mandhana / স্মৃতি মান্ধানা
+C) Deepti Sharma / দীপ্তি শৰ্মা
+D) Jemimah Rodrigues / জেমিমা ৰড্ৰিগেজ
+Ans: A
+

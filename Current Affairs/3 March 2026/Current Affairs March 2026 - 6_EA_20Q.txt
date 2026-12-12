@@ -1,179 +1,159 @@
-1. Which historic landmark site in Assam was officially nominated/inscribed under the UNESCO World Heritage list in recent cultural drives?
-
-শেহতীয়া সাংস্কৃতিক পদক্ষেপত অসমৰ কোনটো ঐতিহাসিক স্থানক ইউনেস্কো ৱৰ্ল্ড হেৰিটেজ তালিকাত অন্তৰ্ভুক্ত কৰা হৈছে?
-A) Agnigarh Tezpur / অগ্নিগড় তেজপুৰ
-B) Moidams – the Mound-Burial System of the Ahom Dynasty / মৈদাম – আহোম ৰাজবংশৰ সমাধিক্ষেত্ৰ ব্যৱস্থা
-C) Rang Ghar Sivasagar / ৰংঘৰ শিৱসাগৰ
-D) Kamakhya Temple / কামাখ্যা মন্দিৰ
-Ans: B
-
-2. World Consumer Rights Day is observed every year on which date?
-
-প্ৰতি বছৰে বিশ্ব গ্ৰাহক অধিকাৰ দিৱস (World Consumer Rights Day) কোনটো তাৰিখে পালন কৰা হয়?
-A) 5th March / ৫ মাৰ্চ
-B) 10th March / ১০ মাৰ্চ
-C) 15th March / ১৫ মাৰ্চ
-D) 20th March / ২০ মাৰ্চ
-Ans: C
-
-3. World Water Day is observed globally on March 22. What is its main focus area?
-
-২২ মাৰ্চত বিশ্বজুৰি বিশ্ব পানী দিৱস পালন কৰা হয়। ইয়াৰ মূল গুৰুত্বৰ বিষয় কি?
-A) Ocean Cleanup / মহাসাগৰ পৰিস্কাৰ কৰা
-B) Sustainable Management of Freshwater Resources / স্বাদু পানী উৎসৰ বহনক্ষম ব্যৱস্থাপনা
-C) Rainwater Harvesting in Urban Areas / নগৰাঞ্চলত বৰষুণৰ পানী সংৰক্ষণ
-D) Prevention of River Pollution / নদী প্ৰদূষণ ৰোধ
-Ans: B
-
-4. On March 24, World Tuberculosis (TB) Day is observed to commemorate the discovery of TB bacteria by whom?
-
-২৪ মাৰ্চত বিশ্ব যক্ষ্মা (TB) দিৱস পালন কৰা হয়। এই দিৱসে কাৰ দ্বাৰা যক্ষ্মা বেক্টেৰিয়া আৱিষ্কাৰৰ স্মৃতি সোঁৱৰাই দিয়ে?
-A) Louis Pasteur / লুই পেষ্টুৰ
-B) Robert Koch / ৰবাৰ্ট কখ
-C) Alexander Fleming / আলেকজেণ্ডাৰ ফ্লেমিং
-D) Edward Jenner / এডৱাৰ্ড জেনাৰ
-Ans: B
-
-5. World Sparrow Day is celebrated every year on which date to raise awareness about house sparrows?
-
-ঘৰচীয়া ঘৰচিৰিকা চৰাইৰ বিষয়ে সচেতনতা বৃদ্ধিৰ বাবে প্ৰতি বছৰে বিশ্ব ঘৰচিৰিকা দিৱস (World Sparrow Day) কোনটো তাৰিখে পালন কৰা হয়?
-A) 12th March / ১২ মাৰ্চ
-B) 18th March / ১৮ মাৰ্চ
-C) 20th March / ২০ মাৰ্চ
-D) 22nd March / ২২ মাৰ্চ
-Ans: C
-
-6. The world's first dedicated freight-only high-speed Shinkansen (cargo carrier) was introduced by which country?
-
-বিশ্বৰ প্ৰথমটো কেৱল মালবাহী উচ্চ-গতিৰ ‘শ্বিনকানচেন’ (Shinkansen) কোনটো দেশে আৰম্ভ কৰিছে?
-A) China / চীন
-B) Japan / জাপান
-C) South Korea / দক্ষিণ কোৰিয়া
-D) Germany / জাৰ্মানী
-Ans: B
-
-7. Litani River, which was recently highlighted in international geopolitics, flows through which country into the Mediterranean Sea?
-
-আন্তৰ্জাতিক ভূ-ৰাজনীতিত শেহতীয়াকৈ চৰ্চালৈ অহা লিটানী নদী কোনখন দেশৰ মাজেৰে ভূমধ্যসাগৰলৈ বৈ গৈছে?
-A) Syria / ছিৰিয়া
-B) Lebanon / লেবানন
-C) Jordan / জৰ্দান
-D) Egypt / ইজিপ্ত
-Ans: B
-
-8. The Convention on the Conservation of Migratory Species of Wild Animals (CMS) operates under which United Nations agency?
-
-বন্যপ্ৰাণীৰ পৰিভ্ৰমী প্ৰজাতি সংৰক্ষণ সন্মিলন (CMS) ৰাষ্ট্ৰসংঘৰ কোনটো সংস্থাৰ অধীনত কাম কৰে?
-A) UNEP (United Nations Environment Programme) / ইউ এন ই পি
-B) UNDP (United Nations Development Programme) / ইউ এন ডি পি
-C) UNESCO / ইউনেস্কো
-D) FAO / খাদ্য আৰু কৃষি সংস্থা
+1. Which team won the 2026 ICC Men's T20 World Cup final played on 8 March 2026 at Narendra Modi Stadium in Ahmedabad?
+৮ মাৰ্চ ২০২৬-ত আহমেদাবাদৰ নৰেন্দ্ৰ মোদী ষ্টেডিয়ামত অনুষ্ঠিত ২০২৬ আই.চি.চি. পুৰুষ টি-২০ বিশ্বকাপৰ ফাইনেলত কোনটো দলে জয়লাভ কৰিছিল?
+A) India / ভাৰত
+B) New Zealand / নিউজিলেণ্ড
+C) England / ইংলেণ্ড
+D) Australia / অষ্ট্ৰেলিয়া
 Ans: A
 
-9. Zero Discrimination Day is globally celebrated on which date in March?
-
-মাৰ্চ মাহৰ কোনটো তাৰিখে বিশ্বজুৰি শূন্য বৈষম্য দিৱস (Zero Discrimination Day) পালন কৰা হয়?
-A) 1st March / ১ মাৰ্চ
-B) 3rd March / ৩ মাৰ্চ
-C) 5th March / ৫ মাৰ্চ
-D) 7th March / ৭ মাৰ্চ
+2. Whom did India defeat in the final of the 2026 ICC Men's T20 World Cup on 8 March 2026?
+৮ মাৰ্চ ২০২৬-ত অনুষ্ঠিত ২০২৬ আই.চি.চি. পুৰুষ টি-২০ বিশ্বকাপৰ ফাইনেলত ভাৰতে কাক পৰাস্ত কৰিছিল?
+A) New Zealand / নিউজিলেণ্ড
+B) South Africa / দক্ষিণ আফ্ৰিকা
+C) Sri Lanka / শ্ৰীলংকা
+D) West Indies / ৱেষ্ট ইণ্ডিজ
 Ans: A
 
-10. World Wildlife Day is observed every year on March 3. What is its main objective?
-
-প্ৰতি বছৰে ৩ মাৰ্চত বিশ্ব বন্যপ্ৰাণী দিৱস পালন কৰা হয়। ইয়াৰ মূল উদ্দেশ্য কি?
-A) Plant 1 million trees / ১০ লাখ গছ ৰোপণ কৰা
-B) Raise awareness of wild fauna and flora conservation / বন্যপ্ৰাণী আৰু উদ্ভিদ সংৰক্ষণৰ বিষয়ে সচেতনতা গঢ়ি তোলা
-C) Stop plastic creation / প্লাষ্টিক প্ৰস্তুতি বন্ধ কৰা
-D) Ban commercial fishing / বাণিজ্যিক মাছ ধৰা নিষিদ্ধ কৰা
-Ans: B
-
-11. Pi Day is celebrated globally by mathematics enthusiasts on which date in March?
-
-গণিতপ্ৰেমীসকলে বিশ্বজুৰি মাৰ্চ মাহৰ কোনটো তাৰিখে পাই দিৱস (Pi Day - π) পালন কৰে?
-A) 10th March / ১০ মাৰ্চ
-B) 14th March / ১৪ মাৰ্চ
-C) 21st March / ২১ মাৰ্চ
-D) 28th March / ২৮ মাৰ্চ
-Ans: B
-
-12. World Meteorological Day is celebrated on March 23 to mark the establishment of which global organization?
-
-কোনটো বিশ্বব্যাপী সংস্থা প্ৰতিষ্ঠাৰ স্মৃতিত ২৩ মাৰ্চত বিশ্ব বতৰ বিজ্ঞান দিৱস (World Meteorological Day) পালন কৰা হয়?
-A) WMO (World Meteorological Organization) / বিশ্ব বতৰ বিজ্ঞান সংস্থা
-B) IPCC / আই পি চি চি
-C) UNESCO / ইউনেস্কো
-D) World Climate Forum / বিশ্ব জলবায়ু মঞ্চ
+3. By winning the 2026 ICC Men's T20 World Cup in March 2026, how many T20 World Cup titles has India won in total?
+মাৰ্চ ২০২৬-ত আই.চি.চি. পুৰুষ টি-২০ বিশ্বকাপ ২০২৬ জয় কৰি ভাৰতে মুঠ কিমানটা টি-২০ বিশ্বকাপ খিতাপ অৰ্জন কৰিলে?
+A) 3 titles / ৩ টা খিতাপ
+B) 2 titles / ২ টা খিতাপ
+C) 4 titles / ৪ টা খিতাপ
+D) 1 title / ১ টা খিতাপ
 Ans: A
 
-13. International Day of Forests is celebrated globally on which date?
+4. Who was the captain of the Indian team that won the 2026 ICC Men's T20 World Cup in March 2026?
+মাৰ্চ ২০২৬-ত আই.চি.চি. পুৰুষ টি-২০ বিশ্বকাপ ২০২৬ জয় কৰা ভাৰতীয় দলটোৰ অধিনায়ক কোন আছিল?
+A) Suryakumar Yadav / সূৰ্যকুমাৰ যাদৱ
+B) Hardik Pandya / হাৰ্দিক পাণ্ডিয়া
+C) Rohit Sharma / ৰোহিত শৰ্মা
+D) Jasprit Bumrah / যশপ্ৰীত বুমৰাহ
+Ans: A
 
-আন্তৰ্জাতিক বন দিৱস (International Day of Forests) বিশ্বজুৰি কোনটো তাৰিখে পালন কৰা হয়?
-A) 18th March / ১৮ মাৰ্চ
-B) 21st March / ২১ মাৰ্চ
-C) 25th March / ২৫ মাৰ্চ
-D) 30th March / ৩০ মাৰ্চ
-Ans: B
+5. Who was named Player of the Tournament in the 2026 ICC Men's T20 World Cup concluded in March 2026?
+মাৰ্চ ২০২৬-ত সামৰণি পৰা আই.চি.চি. পুৰুষ টি-২০ বিশ্বকাপ ২০২৬-ত কোনে প্লেয়াৰ অফ দ্য টুৰ্ণামেণ্টৰ (Player of the Tournament) সন্মান লাভ কৰিছিল?
+A) Sanju Samson / সঞ্জু চেমছন
+B) Jasprit Bumrah / যশপ্ৰীত বুমৰাহ
+C) Varun Chakravarthy / বৰুণ চক্ৰৱৰ্তী
+D) Sahibzada Farhan / চাহিবজাদা ফাৰহান
+Ans: A
 
-14. Which international agency releases the annual Energy Statistics India Report?
+6. Who won the Player of the Match award in the 2026 ICC Men's T20 World Cup final on 8 March 2026?
+৮ মাৰ্চ ২০২৬-ৰ আই.চি.চি. পুৰুষ টি-২০ বিশ্বকাপৰ ফাইনেলত কোনে প্লেয়াৰ অফ দ্য মেচৰ (Player of the Match) বঁটা লাভ কৰিছিল?
+A) Jasprit Bumrah / যশপ্ৰীত বুমৰাহ
+B) Sanju Samson / সঞ্জু চেমছন
+C) Suryakumar Yadav / সূৰ্যকুমাৰ যাদৱ
+D) Mitchell Santner / মিচেল ছেন্টনাৰ
+Ans: A
 
-বাৰ্ষিক শক্তি পৰিসংখ্যা প্ৰতিবেদন চৰকাৰীভাৱে প্ৰকাশ কৰা ৰাষ্ট্ৰীয় প্ৰতিষ্ঠানটো কি?
-A) Ministry of Power / শক্তি মন্ত্ৰালয়
-B) National Statistical Office (NSO), MoSPI / ৰাষ্ট্ৰীয় পৰিসংখ্যা কাৰ্যালয়
-C) NITI Aayog / নীতি আয়োগ
-D) Central Electricity Authority / কেন্দ্ৰীয় বিদ্যুৎ প্ৰাধিকৰণ
-Ans: B
+7. Who was named ICC Men's Player of the Month for March 2026?
+মাৰ্চ ২০২৬-ৰ বাবে আই.চি.চি. পুৰুষ প্লেয়াৰ অফ দ্য মান্থ (ICC Men's Player of the Month) হিচাপে কাক নিৰ্বাচিত কৰা হৈছিল?
+A) Sanju Samson / সঞ্জু চেমছন
+B) Connor Esterhuizen / কনৰ এষ্টাৰহুইজেন
+C) Jasprit Bumrah / যশপ্ৰীত বুমৰাহ
+D) Mitchell Santner / মিচেল ছেন্টনাৰ
+Ans: A
 
-15. World Poetry Day is celebrated annually on March 21 by which UNESCO initiative?
+8. Who was named ICC Women's Player of the Month for March 2026?
+মাৰ্চ ২০২৬-ৰ বাবে আই.চি.চি. মহিলা প্লেয়াৰ অফ দ্য মান্থ (ICC Women's Player of the Month) হিচাপে কাক নিৰ্বাচিত কৰা হৈছিল?
+A) Amelia Kerr (Melie Kerr) / এমেলিয়া কেৰ
+B) Beth Mooney / বেথ মুনি
+C) Ayabonga Khaka / আয়াবংগা খাকা
+D) Harmanpreet Kaur / হৰমনপ্ৰীত কৌৰ
+Ans: A
 
-ইউনেস্কোৰ উদ্যোগত প্ৰতি বছৰে ২১ মাৰ্চত কি দিৱস পালন কৰা হয়?
-A) World Literature Day / বিশ্ব সাহিত্য দিৱস
-B) World Poetry Day / বিশ্ব কবিতা দিৱস
-C) World Arts Day / বিশ্ব কলা দিৱস
-D) World Heritage Day / বিশ্ব ঐতিহ্য দিৱস
-Ans: B
+9. When did the inaugural Khelo India Tribal Games 2026 begin in Chhattisgarh?
+ছত্তীছগড়ত প্ৰথমবাৰৰ বাবে অনুষ্ঠিত খেলো ইণ্ডিয়া ট্ৰাইবেল গেমছ (Khelo India Tribal Games) ২০২৬ কেতিয়া আৰম্ভ হৈছিল?
+A) 25 March 2026 / ২৫ মাৰ্চ ২০২৬
+B) 15 March 2026 / ১৫ মাৰ্চ ২০২৬
+C) 20 March 2026 / ২০ মাৰ্চ ২০২৬
+D) 1 March 2026 / ১ মাৰ্চ ২০২৬
+Ans: A
 
-16. International Day of Happiness is observed globally on which March date?
+10. Which three cities in Chhattisgarh hosted the inaugural Khelo India Tribal Games starting in March 2026?
+মাৰ্চ ২০২৬-ত আৰম্ভ হোৱা প্ৰথম খেলো ইণ্ডিয়া ট্ৰাইবেল গেমছ ছত্তীছগড়ৰ কোন তিনিখন চহৰত অনুষ্ঠিত হৈছিল?
+A) Raipur, Jagdalpur, and Surguja / ৰায়পুৰ, জগদলপুৰ আৰু ছাৰ্গুজা
+B) Raipur, Bilaspur, and Durg / ৰায়পুৰ, বিলাসপুৰ আৰু দুৰ্গ
+C) Korba, Raigarh, and Jagdalpur / ক'ৰবা, ৰায়গড় আৰু জগদলপুৰ
+D) Bhilai, Durg, and Surguja / ভিলাই, দুৰ্গ আৰু ছাৰ্গুজা
+Ans: A
 
-মাৰ্চ মাহৰ কোনটো তাৰিখে বিশ্বজুৰি আন্তৰ্জাতিক সুখ দিৱস (International Day of Happiness) পালন কৰা হয়?
-A) 15th March / ১৫ মাৰ্চ
-B) 20th March / ২০ মাৰ্চ
-C) 25th March / ২৫ মাৰ্চ
-D) 27th March / ২৭ মাৰ্চ
-Ans: B
+11. Which state finished as the overall champion at the Khelo India Tribal Games 2026?
+খেলো ইণ্ডিয়া ট্ৰাইবেল গেমছ ২০২৬-ত কোনখন ৰাজ্যই সামগ্ৰিক চেম্পিয়নৰ (Overall Champion) খিতাপ অৰ্জন কৰিছিল?
+A) Karnataka / কৰ্ণাটক
+B) Odisha / ওড়িশা
+C) Jharkhand / ঝাৰখণ্ড
+D) Chhattisgarh / ছত্তীছগড়
+Ans: A
 
-17. World Theatre Day, created in 1961 by the International Theatre Institute, is celebrated on:
+12. What was the official mascot of the Khelo India Tribal Games 2026?
+খেলো ইণ্ডিয়া ট্ৰাইবেল গেমছ ২০২৬-ৰ আনুষ্ঠানিক শুভাংকৰ (mascot) কি আছিল?
+A) Morveer / মোৰবীৰ
+B) Sheru / শ্বেৰু
+C) Ujjwala / উজ্জ্বলা
+D) Chandu / চন্দু
+Ans: A
 
-ইণ্টাৰনেচনেল থিয়েটাৰ ইনষ্টিটিউটৰ দ্বাৰা ১৯৬১ চনত আৰম্ভ কৰা বিশ্ব নাট্য দিৱস (World Theatre Day) কোন তাৰিখে পালন কৰা হয়?
-A) 20th March / ২০ মাৰ্চ
-B) 22nd March / ২২ মাৰ্চ
-C) 27th March / ২৭ মাৰ্চ
-D) 31st March / ৩১ মাৰ্চ
-Ans: C
+13. Which city in Assam hosted the National Amateur Chess Championship from 17 to 22 March 2026?
+১৭ ৰ পৰা ২২ মাৰ্চ ২০২৬ লৈকে অসমৰ কোনখন চহৰত নেচনেল এমেচাৰ চেছ চেম্পিয়নশ্বিপ (National Amateur Chess Championship) অনুষ্ঠিত হৈছিল?
+A) Guwahati / গুৱাহাটী
+B) Dibrugarh / ডিব্ৰুগড়
+C) Jorhat / যোৰহাট
+D) Silchar / শিলচৰ
+Ans: A
 
-18. World Civil Defence Day is celebrated globally on March 1 to honor:
+14. Where was the 2026 Swiss Open badminton tournament held from 10 to 15 March 2026?
+১০ ৰ পৰা ১৫ মাৰ্চ ২০২৬ লৈকে ২০২৬ চনৰ ছুইছ অ'পেন বেডমিণ্টন প্ৰতিযোগিতা ক'ত অনুষ্ঠিত হৈছিল?
+A) Basel, Switzerland / বাছেল, ছুইজাৰলেণ্ড
+B) Geneva, Switzerland / জেনেভা, ছুইজাৰলেণ্ড
+C) Zurich, Switzerland / জুৰিখ, ছুইজাৰলেণ্ড
+D) Lausanne, Switzerland / লুজান, ছুইজাৰলেণ্ড
+Ans: A
 
-১ মাৰ্চত বিশ্ব অসামৰিক প্ৰতিৰক্ষা দিৱস পালন কৰি কাৰ অৱদানক সন্মান জনোৱা হয়?
-A) Border Defense Forces / সীমান্ত প্ৰতিৰক্ষা বাহিনী
-B) Civil Defence and Emergency Services Personnel / অসামৰিক প্ৰতিৰক্ষা আৰু জৰুৰীকালীন সেৱাৰ কৰ্মী
-C) Traffic Police Forces / ট্ৰাফিক আৰক্ষী বাহিনী
-D) Military Veterans / সামৰিক পেঞ্চনাৰ
-Ans: B
+15. Which country hosted the 2026 AFC Women's Asian Cup where India played Group C matches in March 2026?
+মাৰ্চ ২০২৬-ত ভাৰতে গ্ৰুপ চি-ৰ মেচ খেলা ২০২৬ এ.এফ.চি. মহিলা এছিয়ান কাপ (AFC Women's Asian Cup) কোনখন দেশে আয়োজন কৰিছিল?
+A) Australia / অষ্ট্ৰেলিয়া
+B) India / ভাৰত
+C) Japan / জাপান
+D) Vietnam / ভিয়েটনাম
+Ans: A
 
-19. International Day of Action for Rivers is observed annually on which date?
+16. Which nationwide women's sports initiative was highlighted around International Women's Day on 8 March 2026?
+৮ মাৰ্চ ২০২৬-ত আন্তঃৰাষ্ট্ৰীয় নাৰী দিৱসৰ লগত সংগতি ৰাখি কোনটো দেশজোৰা মহিলা ক্ৰীড়া পদক্ষেপ চৰ্চালৈ আহিছিল?
+A) ASMITA League / অস্মিতা লীগ (ASMITA League)
+B) Khelo Mahila League
+C) Nari Krida Mission
+D) Bharat Mahila Cup
+Ans: A
 
-নদী সংৰক্ষণৰ বাবে আন্তৰ্জাতিক কাৰ্যসূচী দিৱস (International Day of Action for Rivers) প্ৰতি বছৰে কোন তাৰিখে পালন হয়?
-A) 10th March / ১০ মাৰ্চ
-B) 14th March / ১৪ মাৰ্চ
-C) 18th March / ১৮ মাৰ্চ
-D) 22nd March / ২২ মাৰ্চ
-Ans: B
+17. On 10 March 2026, who inaugurated the first phase of Science City, Guwahati at Tepesia, Sonapur?
+১০ মাৰ্চ ২০২৬-ত সোণাপুৰৰ টেপেচিয়াত বিজ্ঞান নগৰী, গুৱাহাটীৰ (Science City, Guwahati) প্ৰথম পৰ্যায় কোনে উদ্বোধন কৰিছিল?
+A) Himanta Biswa Sarma / হিমন্ত বিশ্ব শৰ্মা
+B) Narendra Modi / নৰেন্দ্ৰ মোদী
+C) Keshab Mahanta / কেশৱ মহন্ত
+D) Rameswar Teli / ৰামেশ্বৰ তেলী
+Ans: A
 
-20. World Tuberculosis Day 2026 theme focuses primarily on:
+18. Approximately how many acres of land is Science City, Guwahati spread across?
+বিজ্ঞান নগৰী, গুৱাহাটী (Science City, Guwahati) কিমান একৰ মাটিত বিস্তৃত?
+A) 82 acres / ৮২ একৰ
+B) 45 acres / ৪৫ একৰ
+C) 120 acres / ১২০ একৰ
+D) 60 acres / ৬০ একৰ
+Ans: A
 
-বিশ্ব যক্ষ্মা দিৱস ২০২৬-ৰ থিমে মূলতঃ কিহৰ ওপৰত গুৰুত্ব আৰোপ কৰে?
-A) Ending TB epidemic by accelerating investment and innovation / বিনিয়োগ আৰু উদ্ভাৱন খৰতকীয়া কৰি যক্ষ্মা মহামাৰী নিৰ্মূল কৰা
-B) Free antibiotics for all / সকলোৰে বাবে বিনামূলীয়া এন্টিবায়োটিক
-C) Tobacco ban in public places / ৰাজহুৱা স্থানত ধঁপাত নিষিদ্ধ কৰা
-D) COVID-TB joint vaccination / ক’ভিড-যক্ষ্মা যৌথ টিকাকৰণ
+19. Which two main building blocks are part of the first phase of Science City, Guwahati inaugurated in March 2026?
+মাৰ্চ ২০২৬-ত উদ্বোধন কৰা বিজ্ঞান নগৰী, গুৱাহাটীৰ প্ৰথম পৰ্যায়ত কোন দুটা মূল ভৱন অন্তৰ্ভুক্ত আছে?
+A) Eureka Building and Space Odyssey Building / ইউৰেকা ভৱন আৰু মহাকাশ অডিচি ভৱন
+B) Aryabhatta Block and Raman Block
+C) Brahmaputra Block and Kamrup Block
+D) Discovery Hall and Robotics Hall
+Ans: A
+
+20. What is the name of the 360-degree immersive film showcased at the Omni Theatre of Science City, Guwahati?
+বিজ্ঞান নগৰী, গুৱাহাটীৰ অ'মনি থিয়েটাৰত প্ৰদৰ্শিত ৩৬০-ডিগ্ৰী ইমাৰ্চিভ ছবিখনৰ নাম কি?
+A) Lion of Saraighat – Veer Lachit Barphukan / শৰাইঘাটৰ সিংহ – বীৰ লাচিত বৰফুকন
+B) Majuli – River Island of Assam
+C) Kaziranga – Jewel of the East
+D) Ahom Kingdom – Six Centuries
 Ans: A

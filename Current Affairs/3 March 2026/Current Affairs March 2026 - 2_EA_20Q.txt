@@ -1,179 +1,160 @@
-1. 'ALFA-S' swarm drone project is jointly developed by NewSpace Research and which Indian Defence PSU?
-
-'ALFA-S' স্বাৰ্ম ড্ৰোন প্ৰকল্পটো নিউস্পেচ ৰিচাৰ্চ আৰু কোনটো ভাৰতীয় প্ৰতিৰক্ষা প্ৰতিষ্ঠানৰ যৌথ উদ্যোগত নিৰ্মাণ কৰা হৈছে?
-A) DRDO / ডি.আৰ.ডি.অ.
-B) HAL (Hindustan Aeronautics Limited) / এইচ.এ.এল.
-C) BEL (Bharat Electronics Limited) / বি.ই.এল.
-D) Mazagon Dock / মাঝগাও ডক
-Ans: B
-
-2. What is the total budget outlay transferred under PM-KISAN since its inception in 2019 up to March 2026?
-
-২০১৯ চনত আৰম্ভ হোৱাৰ পৰা ২০২৬ চনৰ মাৰ্চ পৰ্যন্ত পি.এম.-কিষাণ আঁচনিৰ অধীনত মুঠ কিমান ধন হস্তান্তৰ কৰা হৈছে?
-A) ₹1.5 Lakh Crore / ১.৫ লাখ কোটি
-B) ₹2.2 Lakh Crore / ২.২ লাখ কোটি
-C) Over ₹3.45 Lakh Crore / ৩.৪৫ লাখ কোটিতকৈ অধিক
-D) ₹5.0 Lakh Crore / ৫.০ লাখ কোটি
-Ans: C
-
-3. National Safety Day in India is celebrated every year on which date in March?
-
-প্ৰতি বছৰে মাৰ্চ মাহৰ কোনটো তাৰিখে ভাৰতত 'ৰাষ্ট্ৰীয় সুৰক্ষা দিৱস' (National Safety Day) পালন কৰা হয়?
-A) March 1 / ১ মাৰ্চ
-B) March 4 / ৪ মাৰ্চ
-C) March 8 / ৮ মাৰ্চ
-D) March 15 / ১৫ মাৰ্চ
-Ans: B
-
-4. International Women's Day is celebrated annually on which date?
-
-আন্তঃৰাষ্ট্ৰীয় নাৰী দিৱস প্ৰতি বছৰে কোন তাৰিখে পালন কৰা হয়?
-A) March 5 / ৫ মাৰ্চ
-B) March 8 / ৮ মাৰ্চ
-C) March 10 / ১০ মাৰ্চ
-D) March 12 / ১২ মাৰ্চ
-Ans: B
-
-5. Which Indian state launched 'Operation Surakshit Cyberspace' in 2026 to combat digital frauds?
-
-চাইবাৰ অপৰাধ প্ৰতিৰোধ কৰিবলৈ ২০২৬ চনত কোনখন ৰাজ্যৰ আৰক্ষীয়ে 'অপাৰেচন সুৰক্ষিত চাইবাৰস্পেচ' মুকলি কৰে?
-A) Maharashtra / মহাৰাষ্ট্ৰ
-B) Gujarat / গুজৰাট
-C) Assam / অসম
-D) Karnataka / কৰ্ণাটক
-Ans: B
-
-6. World Consumer Rights Day is observed globally on which date?
-
-বিশ্ব গ্ৰাহক অধিকাৰ দিৱস বিশ্বজুৰি কোনটো তাৰিখে পালন কৰা হয়?
-A) March 15 / ১৫ মাৰ্চ
-B) March 20 / ২০ মাৰ্চ
-C) March 22 / ২২ মাৰ্চ
-D) March 24 / ২৪ মাৰ্চ
+1. Approximately how many acres of land is Science City, Guwahati spread across?
+বিজ্ঞান নগৰী, গুৱাহাটী (Science City, Guwahati) কিমান একৰ মাটিত বিস্তৃত?
+A) 82 acres / ৮২ একৰ
+B) 45 acres / ৪৫ একৰ
+C) 120 acres / ১২০ একৰ
+D) 60 acres / ৬০ একৰ
 Ans: A
 
-7. International Day of Mathematics (Pi Day) is celebrated on which date?
-
-আন্তঃৰাষ্ট্ৰীয় গণিত দিৱস (Pi Day) কোন তাৰিখে পালন কৰা হয়?
-A) March 12 / ১২ মাৰ্চ
-B) March 14 / ১৪ মাৰ্চ
-C) March 16 / ১৬ মাৰ্চ
-D) March 18 / ১৮ মাৰ্চ
-Ans: B
-
-8. What is the official theme for World Water Day observed on March 22, 2026?
-
-২২ মাৰ্চ ২০২৬ ত পালিত বিশ্ব জল দিৱসৰ মূল বিষয়বস্তু জল সংৰক্ষণ আৰু কিহৰ ওপৰত আলোকপাত কৰে?
-A) Water for Peace / শান্তিৰ বাবে পানী
-B) Glacier Preservation & Water Security / হিমবাহ সংৰক্ষণ আৰু জল সুৰক্ষা
-C) Groundwater - Making Invisible Visible / ভূগৰ্ভস্থ জল
-D) Clean Water for All / সকলোৰে বাবে বিশুদ্ধ খোৱাপানী
-Ans: B
-
-9. World TB (Tuberculosis) Day is observed every year on which date?
-
-প্ৰতি বছৰে বিশ্ব যক্ষ্মা (TB) দিৱস কোন তাৰিখে পালন কৰা হয়?
-A) March 21 / ২১ মাৰ্চ
-B) March 24 / ২৪ মাৰ্চ
-C) March 27 / ২৭ মাৰ্চ
-D) March 30 / ৩০ মাৰ্চ
-Ans: B
-
-10. Which Ministry oversees the Jal Sanchay Jan Bhagidari initiative in India?
-
-ভাৰতত 'জল সঞ্চয় জন ভাগীদাৰী' অভিযান কোনটো মন্ত্ৰালয়ৰ দ্বাৰা সঞ্চালিত হয়?
-A) Ministry of Jal Shakti / জল শক্তি মন্ত্ৰালয়
-B) Ministry of Earth Sciences / ভূ-বিজ্ঞান মন্ত্ৰালয়
-C) Ministry of Environment / পৰিবেশ মন্ত্ৰালয়
-D) Ministry of Rural Development / গ্ৰামোন্নয়ন মন্ত্ৰালয়
+2. Which two main building blocks are part of the first phase of Science City, Guwahati inaugurated in March 2026?
+মাৰ্চ ২০২৬-ত উদ্বোধন কৰা বিজ্ঞান নগৰী, গুৱাহাটীৰ প্ৰথম পৰ্যায়ত কোন দুটা মূল ভৱন অন্তৰ্ভুক্ত আছে?
+A) Eureka Building and Space Odyssey Building / ইউৰেকা ভৱন আৰু মহাকাশ অডিচি ভৱন
+B) Aryabhatta Block and Raman Block
+C) Brahmaputra Block and Kamrup Block
+D) Discovery Hall and Robotics Hall
 Ans: A
 
-11. Which country partnered with India for the JNTCS 2026 symposium held in Guwahati in March 2026?
-
-২০২৬ চনৰ মাৰ্চ মাহত গুৱাহাটীত অনুষ্ঠিত JNTCS ২০২৬ সন্মিলনত ভাৰতৰ সৈতে কোনখন দেশে অংশগ্ৰহণ কৰে?
-A) Japan / জাপান
-B) South Korea / দক্ষিণ কোৰিয়া
-C) Germany / জাৰ্মানী
-D) France / ফ্ৰান্স
+3. What is the name of the 360-degree immersive film showcased at the Omni Theatre of Science City, Guwahati?
+বিজ্ঞান নগৰী, গুৱাহাটীৰ অ'মনি থিয়েটাৰত প্ৰদৰ্শিত ৩৬০-ডিগ্ৰী ইমাৰ্চিভ ছবিখনৰ নাম কি?
+A) Lion of Saraighat – Veer Lachit Barphukan / শৰাইঘাটৰ সিংহ – বীৰ লাচিত বৰফুকন
+B) Majuli – River Island of Assam
+C) Kaziranga – Jewel of the East
+D) Ahom Kingdom – Six Centuries
 Ans: A
 
-12. World Meteorological Day is observed globally on which date in March?
-
-মাৰ্চ মাহৰ কোনটো তাৰিখে বিশ্ব বতৰ বিজ্ঞান দিৱস (World Meteorological Day) পালন কৰা হয়?
-A) March 21 / ২১ মাৰ্চ
-B) March 22 / ২২ মাৰ্চ
-C) March 23 / ২৩ মাৰ্চ
-D) March 25 / ২৫ মাৰ্চ
-Ans: C
-
-13. World Forestry Day / International Day of Forests is observed on which date?
-
-আন্তঃৰাষ্ট্ৰীয় অৰণ্য দিৱস কোন তাৰিখে পালন কৰা হয়?
-A) March 18 / ১৮ মাৰ্চ
-B) March 20 / ২০ মাৰ্চ
-C) March 21 / ২১ মাৰ্চ
-D) March 22 / ২২ মাৰ্চ
-Ans: C
-
-14. What is the name of India's commercial Matcha Tea produced first time in Assam?
-
-ভাৰতৰ প্ৰথম বাণিজ্যিকভাৱে উৎপাদিত 'মাচ্চা চাহ' (Matcha Tea) কোনখন ৰাজ্যত মুকলি কৰা হয়?
-A) Darjeeling, West Bengal / দাৰ্জিলিং
-B) Assam / অসম
-C) Nilgiri, Tamil Nadu / নীলগিৰি
-D) Himachal Pradesh / হিমাচল প্ৰদেশ
-Ans: B
-
-15. What is the main objective of the 'Catch the Rain' campaign under National Water Mission?
-
-ৰাষ্ট্ৰীয় জল মিছনৰ অধীনত 'ক্যাচ দ্য ৰেইন' (Catch the Rain) অভিযানৰ মূল উদ্দেশ্য কি?
-A) Rainwater harvesting before monsoon / বৰষুণৰ পানী সংৰক্ষণ
-B) River interlinking / নদী সংযোগ
-C) Flood wall construction / বানপানী প্ৰতিৰোধী বেৰ নিৰ্মাণ
-D) Desalination of seawater / সাগৰৰ পানী বিশুদ্ধকৰণ
+4. In March 2026, the Government of Assam signed Memorandums of Settlement (MoS) with how many Kuki militant groups and how many Hmar outfits?
+২০২৬ চনৰ মাৰ্চ মাহত অসম চৰকাৰে কিমানটা কুকি বিদ্ৰোহী গোট আৰু কিমানটা হমাৰ সংগঠনৰ সৈতে শান্তি চুক্তি (MoS) স্বাক্ষৰ কৰিছিল?
+A) Three Kuki groups and one Hmar outfit / তিনিটা কুকি গোট আৰু এটা হমাৰ সংগঠন
+B) Two Kuki groups and two Hmar outfits
+C) Four Kuki groups and one Hmar outfit
+D) Three Kuki groups and two Hmar outfits
 Ans: A
 
-16. Global Sparrow Day is celebrated every year on which date?
-
-প্ৰতি বছৰে 'বিশ্ব ঘৰচিৰিকা দিৱস' (World Sparrow Day) কোন তাৰিখে পালন কৰা হয়?
-A) March 15 / ১৫ মাৰ্চ
-B) March 20 / ২০ মাৰ্চ
-C) March 22 / ২২ মাৰ্চ
-D) March 25 / ২৫ মাৰ্চ
-Ans: B
-
-17. World Happiness Day is celebrated on which date?
-
-বিশ্ব সুখ দিৱস (International Day of Happiness) কোন তাৰিখে পালিত হয়?
-A) March 12 / ১২ মাৰ্চ
-B) March 18 / ১৮ মাৰ্চ
-C) March 20 / ২০ মাৰ্চ
-D) March 24 / ২৪ মাৰ্চ
-Ans: C
-
-18. National Vaccination Day / Immunization Day in India is observed on which date?
-
-ভাৰতত ৰাষ্ট্ৰীয় টিকাকৰণ দিৱস (National Vaccination Day) কোন তাৰিখে পালিত হয়?
-A) March 10 / ১০ মাৰ্চ
-B) March 16 / ১৬ মাৰ্চ
-C) March 19 / ১৯ মাৰ্চ
-D) March 26 / ২৬ মাৰ্চ
-Ans: B
-
-19. Which organization manages the Direct Benefit Transfer (DBT) system for PM-KISAN?
-
-পি.এম.-কিষাণ আঁচনিৰ ডাইৰেক্ট বেনিফিট ট্ৰান্সফাৰ (DBT) ব্যৱস্থা কোনটো প্ৰযুক্তিৰ দ্বাৰা চলোৱা হয়?
-A) Aadhaar-enabled Payment System (AePS) / আধাৰ চালিত পেমেণ্ট ব্যৱস্থা
-B) Blockchain Network / ব্লকচেইন
-C) SWIFT / স্বিফ্ট
-D) Crypto Gateway / ক্ৰিপ্টো
+5. What are the names of the two welfare and development councils established under the Assam peace settlements in March 2026?
+মাৰ্চ ২০২৬-ৰ অসম শান্তি চুক্তিৰ অধীনত কোন দুখন কল্যাণ আৰু উন্নয়ন পৰিষদ গঠন কৰা হৈছিল?
+A) Kuki Welfare and Development Council (KWDC) and Hmar Welfare and Development Council (HWDC) / কুকি কল্যাণ আৰু উন্নয়ন পৰিষদ (KWDC) আৰু হমাৰ কল্যাণ আৰু উন্নয়ন পৰিষদ (HWDC)
+B) Kuki Autonomous Council and Hmar Autonomous Council
+C) Barak Valley Peace and Welfare Council
+D) Karbi and Kuki Development Council
 Ans: A
 
-20. World Theatre Day is celebrated annually on which date?
+6. Where are the headquarters of the Kuki Welfare and Development Council (KWDC) and Hmar Welfare and Development Council (HWDC) located?
+কুকি কল্যাণ আৰু উন্নয়ন পৰিষদ (KWDC) আৰু হমাৰ কল্যাণ আৰু উন্নয়ন পৰিষদ (HWDC)-ৰ মুখ্য কাৰ্যালয় ক'ত অৱস্থিত?
+A) Guwahati / গুৱাহাটী
+B) Silchar / শিলচৰ
+C) Haflong / হাফলং
+D) Diphu / ডিফু
+Ans: A
 
-বিশ্ব নাট্য দিৱস (World Theatre Day) প্ৰতি বছৰে কোন তাৰিখে পালন কৰা হয়?
-A) March 20 / ২০ মাৰ্চ
-B) March 25 / ২৫ মাৰ্চ
-C) March 27 / ২৭ মাৰ্চ
-D) March 31 / ৩১ মাৰ্চ
-Ans: C
+7. In March 2026, which institution took the lead in establishing a Northeast India–Japan International Academic and Research Consortium with 22 regional institutions?
+২০২৬ চনৰ মাৰ্চ মাহত উত্তৰ-পূব ভাৰতৰ ২২ টা প্ৰতিষ্ঠানৰ সৈতে উত্তৰ-পূব ভাৰত–জাপান আন্তঃৰাষ্ট্ৰীয় শৈক্ষিক আৰু গৱেষণা সংঘ (Northeast India–Japan International Academic and Research Consortium) গঠনত কোনটো প্ৰতিষ্ঠানে নেতৃত্ব দিছিল?
+A) IIT Guwahati / আই.আই.টি. গুৱাহাটী
+B) Tezpur University / তেজপুৰ বিশ্ববিদ্যালয়
+C) Gauhati University / গুৱাহাটী বিশ্ববিদ্যালয়
+D) NIT Silchar / এন.আই.টি. শিলচৰ
+Ans: A
+
+8. Which Japanese university co-organized the Northeast India–Japan academic consortium collaboration with IIT Guwahati in March 2026?
+মাৰ্চ ২০২৬-ত আই.আই.টি. গুৱাহাটীৰ সৈতে উত্তৰ-পূব ভাৰত–জাপান শৈক্ষিক সংঘৰ সহযোগিতা কোনখন জাপানী বিশ্ববিদ্যালয়ে যুটীয়াভাৱে আয়োজন কৰিছিল?
+A) Gifu University / গিফু বিশ্ববিদ্যালয়
+B) University of Tokyo / টকিঅ' বিশ্ববিদ্যালয়
+C) Kyoto University / কিয়'ট' বিশ্ববিদ্যালয়
+D) Osaka University / অছাকা বিশ্ববিদ্যালয়
+Ans: A
+
+9. National Affairs, Science & Governance (March 2026)
+26. On 6 March 2026, Union Minister Dr. Jitendra Singh visited Lakshadweep to review which renewable-energy desalination project at Kavaratti Island?
+৬ মাৰ্চ ২০২৬-ত কেন্দ্ৰীয় মন্ত্ৰী ড° জিতেন্দ্ৰ সিঙে কাৱাৰাট্টি দ্বীপত কোনটো নবীকৰণযোগ্য শক্তি-ভিত্তিক বিশুদ্ধীকৰণ (desalination) প্ৰকল্প পৰিদৰ্শন কৰিবলৈ লাক্ষাদ্বীপ ভ্ৰমণ কৰিছিল?
+A) Ocean Thermal Energy Conversion (OTEC) desalination plant / অ'চেন থাৰ্মেল এনাৰ্জি কনভাৰশ্যন (OTEC) বিশুদ্ধীকৰণ প্ৰকল্প
+B) Tidal Barrage Desalination Plant
+C) Floating Solar Reverse Osmosis Plant
+D) Wave Energy Distillation Unit
+Ans: A
+
+10. Which institute under the Ministry of Earth Sciences developed the OTEC desalination plant in Lakshadweep reviewed in March 2026?
+মাৰ্চ ২০২৬-ত পৰিদৰ্শন কৰা লাক্ষাদ্বীপৰ OTEC বিশুদ্ধীকৰণ প্ৰকল্পটো পৃথিৱী বিজ্ঞান মন্ত্ৰালয়ৰ অধীনস্থ কোনটো প্ৰতিষ্ঠানে গঢ়ি তুলিছিল?
+A) National Institute of Ocean Technology (NIOT) / নেচনেল ইনষ্টিটিউট অফ অ'চেন টেকন'লজি (NIOT)
+B) INCOIS / ইনকইছ
+C) NCAOR / এন.চি.এ.অ'.আৰ.
+D) NIO Goa / এন.আই.অ'. গোৱা
+Ans: A
+
+11. In March 2026, the Government of India invited nominations for which national awards recognizing excellence in Science, Technology, and Innovation?
+২০২৬ চনৰ মাৰ্চ মাহত ভাৰত চৰকাৰে বিজ্ঞান, প্ৰযুক্তি আৰু উদ্ভাৱনৰ ক্ষেত্ৰত উৎকৃষ্টতাৰ স্বীকৃতি স্বৰূপে কোনটো ৰাষ্ট্ৰীয় বঁটাৰ বাবে মনোনয়ন আহ্বান কৰিছিল?
+A) Rashtriya Vigyan Puraskar (RVP) 2026 / ৰাষ্ট্ৰীয় বিজ্ঞান পুৰস্কাৰ (RVP) ২০২৬
+B) Shanti Swarup Bhatnagar Memorial Award 2026
+C) Bharat Vigyan Ratna 2026
+D) National Innovation Samman 2026
+Ans: A
+
+12. How many distinct categories make up the Rashtriya Vigyan Puraskar (RVP) 2026 announced in March 2026?
+মাৰ্চ ২০২৬-ত ঘোষিত ৰাষ্ট্ৰীয় বিজ্ঞান পুৰস্কাৰ (RVP) ২০২৬ কিমানটা পৃথক শ্ৰেণীত প্ৰদান কৰা হয়?
+A) Four categories / চাৰিটা শ্ৰেণীত
+B) Three categories / তিনিটা শ্ৰেণীত
+C) Five categories / পাঁচটা শ্ৰেণীত
+D) Six categories / ছটা শ্ৰেণীত
+Ans: A
+
+13. Which young-scientist category of Rashtriya Vigyan Puraskar 2026 is aimed at researchers up to 45 years of age?
+ৰাষ্ট্ৰীয় বিজ্ঞান পুৰস্কাৰ ২০২৬-ৰ কোনটো শ্ৰেণী ৪৫ বছৰ বয়সৰ অনুৰ্ধ্বৰ যুৱ বিজ্ঞানীসকলক উৎসাহিত কৰিবলৈ প্ৰদান কৰা হয়?
+A) Vigyan Yuva-Shanti Swarup Bhatnagar (VY-SSB) / বিজ্ঞান যুৱ-শান্তি স্বৰূপ ভাটনাগৰ (VY-SSB)
+B) Vigyan Ratna (VR)
+C) Vigyan Shri (VS)
+D) Vigyan Team (VT)
+Ans: A
+
+14. Which portal is used to submit online nominations for the Rashtriya Vigyan Puraskar 2026?
+ৰাষ্ট্ৰীয় বিজ্ঞান পুৰস্কাৰ ২০২৬-ৰ বাবে অনলাইন মনোনয়ন দাখিল কৰিবলৈ কোনটো প'ৰ্টেল ব্যৱহাৰ কৰা হয়?
+A) Ministry of Home Affairs Awards Portal (awards.gov.in) / গৃহ মন্ত্ৰালয়ৰ বঁটা প'ৰ্টেল (awards.gov.in)
+B) MyGov Portal
+C) CSIR Nomination Portal
+D) Vigyan Prasar Portal
+Ans: A
+
+15. Which committee or secretariat administers the Rashtriya Vigyan Puraskar 2026 under the Principal Scientific Advisor?
+প্ৰধান বৈজ্ঞানিক উপদেষ্টাৰ অধীনত ৰাষ্ট্ৰীয় বিজ্ঞান পুৰস্কাৰ ২০২৬ কোনটো সচিবালয়ে পৰিচালনা কৰে?
+A) RVP Secretariat, CSIR (Ministry of Science & Technology) / RVP সচিবালয়, CSIR
+B) NITI Aayog Science Cell
+C) ISRO Awards Directorate
+D) DST National Council
+Ans: A
+
+16. Which state celebrated its Foundation Day on 30 March 2026?
+৩০ মাৰ্চ ২০২৬-ত কোনখন ৰাজ্যই প্ৰতিষ্ঠা দিৱস উদযাপন কৰিছিল?
+A) Rajasthan / ৰাজস্থান
+B) Bihar / বিহাৰ
+C) Odisha / ওড়িশা
+D) Madhya Pradesh / মধ্য প্ৰদেশ
+Ans: A
+
+17. In March 2026, which Canadian space agency and Indian space agency committed to a new working agreement covering atmospheric science, space robotics, human spaceflight, and quantum communication?
+২০২৬ চনৰ মাৰ্চ মাহত বায়ুমণ্ডলীয় বিজ্ঞান, মহাকাশ ৰবটিক্স, মানৱ মহাকাশযান আৰু কোৱান্টাম যোগাযোগ সামৰি কোন দুটা মহাকাশ সংস্থাই নতুন কাৰ্যকৰী চুক্তিত প্ৰতিশ্ৰুতিবদ্ধ হৈছিল?
+A) Canadian Space Agency (CSA) and ISRO / কানাডিয়ান স্পেচ এজেন্সী আৰু ইছৰ'
+B) CSA and NASA
+C) CSA and JAXA
+D) CSA and ESA
+Ans: A
+
+18. Which Chinese experimental satellite was launched on 27 March 2026 into a sun-synchronous polar orbit at roughly 500 km altitude?
+২৭ মাৰ্চ ২০২৬-ত প্ৰায় ৫০০ কিলোমিটাৰ উচ্চতাৰ এক সূৰ্য-সমলয় মেৰু কক্ষপথত কোনটো চীনা পৰীক্ষামূলক উপগ্ৰহ উৎক্ষেপণ কৰা হৈছিল?
+A) Shiyan-33 / শ্বিয়ান-৩৩ (Shiyan-33)
+B) Tiangong-4 / তিয়াংগং-৪
+C) Fengyun-5 / ফেংয়ুন-৫
+D) Yaogan-42 / য়াওগান-৪২
+Ans: A
+
+19. Zero Discrimination Day is observed globally every year on which date in March?
+মাৰ্চ মাহৰ কোন তাৰিখে প্ৰতি বছৰে বিশ্বজুৰি শূন্য বৈষম্য দিৱস (Zero Discrimination Day) পালন কৰা হয়?
+A) 1 March / ১ মাৰ্চ
+B) 3 March / ৩ মাৰ্চ
+C) 8 March / ৮ মাৰ্চ
+D) 22 March / ২২ মাৰ্চ
+Ans: A
+
+20. What is the symbol associated with Zero Discrimination Day?
+শূন্য বৈষম্য দিৱসৰ (Zero Discrimination Day) সৈতে জড়িত প্ৰতীকটো কি?
+A) Butterfly / পখিলা
+B) Dove / কপৌ
+C) Olive branch / জলফাইৰ ডাল
+D) Lotus / পদুম
+Ans: A

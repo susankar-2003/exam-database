@@ -1,179 +1,159 @@
-1. Under the 'Mukhya Mantri Nijut Moina' scheme, what monthly financial assistance is provided to girl students pursuing degree (undergraduate) courses?
-
-'মুখ্যমন্ত্ৰী নিজুত মইনা' আঁচনিৰ অধীনত ডিগ্ৰী (স্নাতক) পাঠ্যক্ৰমত অধ্যায়নৰত ছাত্ৰীসকলক মাহিলী কিমান টকাৰ বিত্তীয় সাহায্য প্ৰদান কৰা হয়?
-A) ₹1,000
-B) ₹1,250
-C) ₹2,500
-D) ₹2,000
-Ans: B
-
-2. What is the main objective of the 'PM-Surya Ghar: Muft Bijli Yojana'?
-
-'PM-সূৰ্য্য ঘৰ: মুফ্‌ট বিজলী যোজনা'ৰ মুখ্য উদ্দেশ্য কি?
-A) Free electricity to farmers for irrigation / কৃষকসকলক সিঞ্চনৰ বাবে বিনামূলীয়া বিদ্যুৎ
-B) Provide 300 units of free monthly solar electricity to 1 crore households / ১ কোটি পৰিয়ালক মাহিলী ৩০০ ইউনিট পৰ্যন্ত বিনামূলীয়া সৌৰ বিদ্যুৎ যোগান
-C) Installing solar streetlights in all Gram Panchayats / সকলো গ্ৰাম পঞ্চায়তত সৌৰ পথৰ লাইট স্থাপন
-D) Free electricity for government offices / চৰকাৰী কাৰ্যালয়সমূহৰ বাবে বিনামূলীয়া বিদ্যুৎ
-Ans: B
-
-3. What is the name of the scheme launched by the Government of Assam to correct land records, resolve ownership disputes, and provide digital land services?
-
-ভূমিৰ ৰেকৰ্ড শুদ্ধ কৰা, মালিকীস্বত্বৰ বিবাদ নিৰ্সন কৰা আৰু ডিজিটেল ভূমি সেৱা আগবঢ়াবলৈ অসম চৰকাৰে আৰম্ভ কৰা আঁচনিখনৰ নাম কি?
-A) Mission Basundhara / মিছন বসুন্ধৰা
-B) Mission Bhumiputra / মিছন ভূমিপুত্ৰ
-C) Mission Asom / মিছন অসম
-D) Assam Land Scheme / অসম লেণ্ড স্কিম
+1. On 14 February 2026, Prime Minister Narendra Modi inaugurated which Emergency Landing Facility (ELF) highway strip in Assam?
+১৪ ফেব্ৰুৱাৰী ২০২৬-ত প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে অসমত কোনটো জৰুৰীকালীন অৱতৰণ সুবিধা (ELF) ঘাইপথ অংশ উদ্বোধন কৰিছিল?
+A) Moran ELF on NH-37 / ৩৭ নং ৰাষ্ট্ৰীয় ঘাইপথত মৰাণ ELF
+B) Bokakhat ELF on NH-715 / ৭১৫ নং ৰাষ্ট্ৰীয় ঘাইপথত বোকাখাত ELF
+C) Rangia ELF on NH-27 / ২৭ নং ৰাষ্ট্ৰীয় ঘাইপথত ৰঙিয়া ELF
+D) Silchar ELF on NH-306 / ৩০৬ নং ৰাষ্ট্ৰীয় ঘাইপথত শিলচৰ ELF
 Ans: A
 
-4. Under 'Orunodoi 3.0', what is the monthly financial assistance provided to eligible women beneficiaries through Direct Benefit Transfer (DBT)?
-
-'অৰুণোদয় ৩.০'ৰ অধীনত যোগ্য মহিলা হিতাধিকাৰীসকলক প্ৰত্যক্ষ লাভ হস্তান্তৰ (DBT) ৰ জৰিয়তে মাহিলী কিমান বিত্তীয় সাহায্য প্ৰদান কৰা হয়?
-A) ₹1,000
-B) ₹1,250
-C) ₹1,500
-D) ₹2,000
-Ans: B
-
-5. Which group is the main target of the 'Mukhyamantri Mahila Udyamita Abhiyan' (MMUA) in Assam?
-
-অসমৰ 'মুখ্যমন্ত্ৰী মহিলা উদ্যমিতা অভিযান' (MMUA) ৰ মূল লক্ষ্য গ্ৰুপ কোনসকল?
-A) High school girl students / হাইস্কুলৰ ছাত্ৰীসকল
-B) Self Help Group (SHG) members in rural areas / গ্ৰামাঞ্চলৰ আত্মসহায়ক গোটৰ (SHG) মহিলাসকল
-C) Anganwadi workers / অংগনবাড়ী কৰ্মীসকল
-D) College women teachers / কলেজৰ মহিলা শিক্ষয়িত্ৰীসকল
-Ans: B
-
-6. What is the total capital/grant provided under 'CMAAA' (Chief Minister's Atmanirbhar Asom Abhiyan) combining the 1st and 2nd phases?
-
-'CMAAA' (মুখ্যমন্ত্ৰী আত্মনিৰ্ভৰ অসম অভিযান) ৰ অধীনত ১ম আৰু ২য় পৰ্যায় মিলাই মূঠ কিমান মূলধন/অনুদ্যান আগবঢ়োৱা হয়?
-A) ₹1 Lakh
-B) ₹2 Lakh
-C) ₹3 Lakh
-D) ₹50,000
-Ans: B
-
-7. Which Union Ministry implements the 'PM-DevINE' scheme adopted for the North-Eastern region?
-
-উত্তৰ-পূৰ্বাঞ্চলৰ বাবে গ্ৰহণ কৰা 'PM-DevINE' আঁচনিখন কোনটো কেন্দ্ৰীয় মন্ত্ৰালয়ে ৰূপায়ণ কৰে?
-A) Ministry of Finance / বিত্ত মন্ত্ৰালয়
-B) Ministry of Development of North Eastern Region (DoNER) / উত্তৰ-পূব অঞ্চল উন্নয়ন মন্ত্ৰালয়
-C) Ministry of Home Affairs / গৃহ মন্ত্ৰালয়
-D) Ministry of Rural Development / গ্ৰামোন্নয়ন মন্ত্ৰালয়
-Ans: B
-
-8. What is the full form of the word 'PRANAM' in the PM-PRANAM scheme launched by the Government of India?
-
-ভাৰত চৰকাৰে আৰম্ভ কৰা PM-PRANAM আঁচনিখনত 'PRANAM' শব্দটোৰ সম্পূৰ্ণ ৰূপ কি?
-A) Programme for Restoration, Awareness, Nourishment and Amelioration of Mother Earth
-B) Pollution Reduction and National Agricultural Mission
-C) Project for Rural Agriculture and Natural Farming Movement
-D) Protection of Rivers and Natural Assets Mission
+2. Which transport aircraft carrying PM Narendra Modi landed at the Moran Emergency Landing Facility (ELF) in Assam on 14 February 2026?
+১৪ ফেব্ৰুৱাৰী ২০২৬-ত প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীক কঢ়িয়াই অনা কোনখন পৰিবহণ বিমানে অসমৰ মৰাণ জৰুৰীকালীন অৱতৰণ সুবিধাত (ELF) অৱতৰণ কৰিছিল?
+A) C-130J Super Hercules / চি-১৩০জে ছুপাৰ হাৰকিউলিছ
+B) C-17 Globemaster III / চি-১৭ গ্ল'বমাষ্টাৰ III
+C) Boeing 777 Air India One / ব'য়িং ৭৭৭ এয়াৰ ইণ্ডিয়া ৱান
+D) Dornier Do-228 / ডৰ্নিয়াৰ ড'-২২৮
 Ans: A
 
-9. Under the 'Ayushman Asom' scheme, what is the amount of health insurance cover provided to each family per year?
+3. Which bridge over the Brahmaputra connecting Guwahati and North Guwahati was inaugurated by PM Narendra Modi in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত গুৱাহাটী আৰু উত্তৰ গুৱাহাটীক সংযোগ কৰা ব্ৰহ্মপুত্ৰৰ ওপৰৰ কোনখন দলং প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে উদ্বোধন কৰিছিল?
+A) Kumar Bhaskar Varma Setu / কুমাৰ ভাস্কৰ বৰ্মা সেতু
+B) Lachit Borphukan Setu / লাচিত বৰফুকন সেতু
+C) Naranarayan Setu / নৰনাৰায়ণ সেতু
+D) Bir Chilarai Setu / বীৰ চিলাৰায় সেতু
+Ans: A
 
-'আয়ুষ্মান অসম' আঁচনিৰ অধীনত প্ৰতিটো পৰিয়ালক প্ৰতি বছৰে কিমান টকাৰ স্বাস্থ্য বীমা সুৰক্ষা প্ৰদান কৰা হয়?
-A) ₹2 Lakh
-B) ₹3 Lakh
-C) ₹5 Lakh
-D) ₹10 Lakh
-Ans: C
+4. Which premier management institute's temporary campus in Guwahati was inaugurated by PM Narendra Modi on 14 February 2026?
+১৪ ফেব্ৰুৱাৰী ২০২৬-ত প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে গুৱাহাটীত কোনটো অগ্ৰণী ব্যৱস্থাপনা প্ৰতিষ্ঠানৰ অস্থায়ী চৌহদ উদ্বোধন কৰিছিল?
+A) IIM Guwahati / আই.আই.এম. গুৱাহাটী
+B) XLRI Guwahati / এক্স.এল.আৰ.আই. গুৱাহাটী
+C) IIFT Guwahati / আই.আই.এফ.টি. গুৱাহাটী
+D) MDI Guwahati / এম.ডি.আই. গুৱাহাটী
+Ans: A
 
-10. What is the main objective of the 'Bana Mitra Abhiyan' launched in Assam?
+5. Which AI data infrastructure facility in Guwahati was inaugurated by PM Narendra Modi on 14 February 2026?
+১৪ ফেব্ৰুৱাৰী ২০২৬-ত প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে গুৱাহাটীত কোনটো এ.আই. ডাটা আন্তঃগাঁথনি সুবিধা উদ্বোধন কৰিছিল?
+A) National Data Centre for North East Region at Amingaon / আমিনগাঁৱত উত্তৰ-পূব অঞ্চলৰ ৰাষ্ট্ৰীয় ডাটা কেন্দ্ৰ
+B) Assam Supercomputing Park at Jalukbari / জালুকবাৰীত অসম ছুপাৰকম্পিউটিং পাৰ্ক
+C) Northeast Cloud Hub at Khanapara / খানাপাৰাত নৰ্থইষ্ট ক্লাউড হাব
+D) Brahmaputra AI Grid at Dispur / দিছপুৰত ব্ৰহ্মপুত্ৰ এ.আই. গ্ৰিড
+Ans: A
 
-অসমত আৰম্ভ কৰা 'বন মিত্ৰ অভিযান'ৰ মূল উদ্দেশ্য কি?
-A) Wild elephant tracking / বনৰীয়া হাতী অনুসৰণ
-B) Forest protection and community-led afforestation / বনাঞ্চল সুৰক্ষা আৰু ৰাজহুৱা বনীকৰণ
-C) Wildlife photography incentive / বন্যপ্ৰাণী ফটোগ্ৰাফী প্ৰেৰণা
-D) Timber trade regulation / কাঠ ব্যৱসায় নিয়ন্ত্ৰণ
+6. How many electric buses were flagged off by PM Narendra Modi under PM-eBus Sewa across Guwahati, Nagpur, Bhavnagar, and Chandigarh in February 2026?
+ফেব্ৰুৱাৰী ২০২৬-ত গুৱাহাটী, নাগপুৰ, ভাৱনগৰ আৰু চণ্ডীগড়ত পি.এম.-ইবাছ সেৱাৰ অধীনত প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে কিমানখন ইলেক্ট্ৰিক বাছৰ ফ্লেগ অফ কৰিছিল?
+A) 100 electric buses / ১০০ খন ইলেক্ট্ৰিক বাছ
+B) 225 electric buses / ২২৫ খন ইলেক্ট্ৰিক বাছ
+C) 350 electric buses / ৩৫০ খন ইলেক্ট্ৰিক বাছ
+D) 500 electric buses / ৫০০ খন ইলেক্ট্ৰিক বাছ
 Ans: B
 
-11. Under which scheme are free bicycles provided to class 8 students of government schools in Assam?
-
-অসমৰ চৰকাৰী বিদ্যালয়ৰ অষ্টম শ্ৰেণীৰ ছাত্ৰ-ছাত্ৰীক কোনখন আঁচনিৰ অধীনত বিনামূলীয়া চাইকেল প্ৰদান কৰা হয়?
-A) Pragyan Bharati Scheme / প্ৰজ্ঞান ভাৰতী আঁচনি
-B) Anundoram Borooah Award / আনন্দৰাম বৰুৱা বঁটা
-C) Mukhyamantri Baisakhi Scheme / মুখ্যমন্ত্ৰী বৈশাখী আঁচনি
-D) Mukhyamantri Cycle Vitaran Scheme / মুখ্যমন্ত্ৰী চাইকেল বিতৰণ আঁচনি
+7. Which newly constructed integrated terminal at Lokpriya Gopinath Bordoloi International Airport (LGBIA), Guwahati began commercial operations in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত গুৱাহাটীৰ লোকপ্ৰিয় গোপীনাথ বৰদলৈ আন্তঃৰাষ্ট্ৰীয় বিমানবন্দৰত (LGBIA) কোনটো নৱনিৰ্মিত সংহত টাৰ্মিনেলে বাণিজ্যিক কাৰ্যকলাপ আৰম্ভ কৰিছিল?
+A) Terminal 2 (Bamboo Orchids theme) / টাৰ্মিনেল ২ (বাঁহ-কপৌফুল আৰ্হি)
+B) Terminal 3 (Kaziranga theme) / টাৰ্মিনেল ৩ (কাজিৰঙা আৰ্হি)
+C) Terminal 4 (Tea Garden theme) / টাৰ্মিনেল ৪ (চাহ বাগিচা আৰ্হি)
+D) Terminal 1B (Majuli theme) / টাৰ্মিনেল ১বি (মাজুলী আৰ্হি)
 Ans: A
 
-12. The 'PM-PRANAM' scheme places special emphasis on reducing the use of which product in the agriculture sector?
+8. Where did Union Home Minister Amit Shah formally launch the Vibrant Villages Programme–II (VVP-II) on 20 February 2026?
+২০ ফেব্ৰুৱাৰী ২০২৬-ত কেন্দ্ৰীয় গৃহ মন্ত্ৰী অমিত শ্বাহে ক'ত ভাইব্ৰেণ্ট ভিলেজেছ প্ৰগ্ৰেম–II (VVP-II) আনুষ্ঠানিকভাৱে মুকলি কৰিছিল?
+A) Nathanpur village, Cachar district, Assam / নাথানপুৰ গাঁও, কাছাৰ জিলা, অসম
+B) Kibithoo village, Arunachal Pradesh / কিবিথু গাঁও, অৰুণাচল প্ৰদেশ
+C) Dawki village, Meghalaya / ডাউকী গাঁও, মেঘালয়
+D) Moreh village, Manipur / ম'ৰে গাঁও, মণিপুৰ
+Ans: A
 
-'PM-PRANAM' আঁচনিখনে কৃষি খণ্ডত কোনটো সামগ্ৰীৰ ব্যৱহাৰ হ্ৰাস কৰাৰ ওপৰত বিশেষ গুৰুত্ব দিয়ে?
-A) Groundwater / ভূ-গৰ্ভস্থ পানী
-B) Chemical Fertilizers / ৰাসায়নিক সাৰ
-C) Plastic Pipes / প্লাষ্টিক পাইপ
-D) Pesticides only / কেৱল কীটনাশক
+9. Who presented the Assam Interim Budget (Vote on Account) 2026–27 in the Assam Legislative Assembly in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত অসম বিধানসভাত ২০২৬–২৭ বৰ্ষৰ অন্তৰ্ৱৰ্তীকালীন বাজেট (Vote on Account) কোনে দাখিল কৰিছিল?
+A) Ajanta Neog / অজন্তা নেওগ
+B) Himanta Biswa Sarma / হিমন্ত বিশ্ব শৰ্মা
+C) Pijush Hazarika / পীয়ূষ হাজৰিকা
+D) Atul Bora / অতুল বৰা
+Ans: A
+
+10. Which Assamese veteran poet and Jnanpith Awardee's birth anniversary or memorial award event was commemorated across Assam in February 2026 alongside the Assam Sahitya Sabha session?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত অসম সাহিত্য সভাৰ অধিৱেশনৰ সমান্তৰালভাৱে অসমত কোনগৰাকী বৰ্ষীয়ান সাহিত্যিকৰ নামত বঁটা প্ৰদান কৰা হৈছিল?
+A) Nilmani Phookan / নীলমণি ফুকন
+B) Birendra Kumar Bhattacharya / বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্য
+C) Mamoni Raisom Goswami / মামণি ৰয়ছম গোস্বামী
+D) Homen Borgohain / হোমেন বৰগোহাঞি
+Ans: A
+
+11. Which tribal community's spring festival 'Ali Aye Ligang' was celebrated across Upper Assam on 18 February 2026?
+১৮ ফেব্ৰুৱাৰী ২০২৬-ত উজনি অসমত কোনটো জনগোষ্ঠীৰ বসন্ত উৎসৱ 'আলি আঃয়ে লৃগাং' উদযাপন কৰা হৈছিল?
+A) Mising community / মিচিং জনগোষ্ঠী
+B) Bodo community / বড়ো জনগোষ্ঠী
+C) Tiwa community / তিৱা জনগোষ্ঠী
+D) Karbi community / কাৰ্বি জনগোষ্ঠী
+Ans: A
+
+12. Which Assamese freedom fighter and social reformer's death anniversary is observed in Assam on 19 February every year?
+প্ৰতি বছৰে ১৯ ফেব্ৰুৱাৰীত অসমত কোনগৰাকী স্বাধীনতা সংগ্ৰামী তথা সমাজ সংস্কাৰকৰ মৃত্যু বাৰ্ষিকী পালন কৰা হয়?
+A) Tarun Ram Phookan / তৰুণৰাম ফুকন
+B) Nabin Chandra Bordoloi / নবীন চন্দ্ৰ বৰদলৈ
+C) Gopinath Bordoloi / গোপীনাথ বৰদলৈ
+D) Bishnuram Medhi / বিষ্ণুৰাম মেধি
 Ans: B
 
-13. What is the main objective of the 'SVAYEM' (Swami Vivekananda Assam Youth Empowerment) scheme in Assam?
-
-অসমৰ 'SVAYEM' (স্বামী বিবেকানন্দ অসম ইউথ এমপাৱাৰমেণ্ট) আঁচনিৰ মূল উদ্দেশ্য কি?
-A) Free Higher Education / বিনামূলীয়া উচ্চ শিক্ষা
-B) Self-employment and Micro-enterprises / আত্মসংস্থান আৰু ক্ষুদ্র উদ্যোগ স্থাপন
-C) Sports Scholarships / ক্ৰীড়া জলপানী
-D) Overseas Employment / বিদেশত সংস্থান
-Ans: B
-
-14. Under the Food Security Scheme of Assam, ration cardholders are provided masoor dal, sugar, and salt at subsidized rates in addition to rice. At what subsidized rate is masoor dal provided per kg?
-
-অসমৰ খাদ্য সুৰক্ষা আঁচনিৰ অধীনত ৰেচন কাৰ্ডধাৰীক চাউলৰ উপৰি ৰেহাই মূল্যত মচুৰ দাইল, চেনি আৰু নিমখ যোগান ধৰা হয়। ইয়াত প্ৰতি কেজি মচুৰ দাইল কিমান ৰেহাই মূল্যত দিয়া হয়?
-A) ₹10/kg
-B) ₹20/kg
-C) ₹25/kg
-D) ₹30/kg
-Ans: C
-
-15. What is provided to students who perform excellently in the Class 12 exams under the 'Banikanta Kakati Award'?
-
-'বাণীকান্ত কাকতি বঁটা'ৰ অধীনত দ্বাদশ শ্ৰেণীৰ পৰীক্ষাত উৎকৃষ্ট ফল দেখুওৱা ছাত্ৰ-ছাত্ৰীক কি প্ৰদান কৰা হয়?
-A) Laptops / লেপটপ
-B) Scooters (Petrol / Electric) / স্কুটাৰ (পেট্ৰ'ল বা ই-স্কুটাৰ)
-C) ₹50,000 Cash Deposit / ৫০,০০০ টকাৰ নগদ ধন
-D) Free Solar Panel / বিনামূলীয়া সৌৰ পেনেল
-Ans: B
-
-16. What is the main target of the 'Lakhpati Didi' initiative implemented across the country, including Assam?
-
-দেশৰ লগতে অসমত ৰূপায়ণ কৰা 'লখপতি দিদী' উদ্যোগৰ মূল লক্ষ্য কি?
-A) Make 3 crore SHG women earn at least ₹1 Lakh annually / ৩ কোটি আত্মসহায়ক গোটৰ মহিলাই যাতে বছৰেকত অতি কমেও ১ লাখ টকা উপাৰ্জন কৰিব পাৰে
-B) Provide ₹1 Lakh direct loan / ১ লাখ টকাৰ প্ৰত্যক্ষ ঋণ প্ৰদান
-C) Provide 1 Lakh government jobs to women / মহিলাসকলক ১ লাখ চৰকাৰী চাকৰি প্ৰদান
-D) Offer ₹1 Lakh maternity assistance / ১ লাখ টকাৰ মাতৃত্বকালীন সাহায্য
+13. Which Indian city hosted the global 'India AI Impact Summit 2026' from 16 to 20 February 2026?
+১৬ ৰ পৰা ২০ ফেব্ৰুৱাৰী ২০২৬ লৈকে ভাৰতৰ কোনখন চহৰত বিশ্বব্যাপী 'ইণ্ডিয়া এ.আই. ইমপেক্ট ছামিট ২০২৬' (India AI Impact Summit 2026) অনুষ্ঠিত হৈছিল?
+A) New Delhi (Bharat Mandapam) / নতুন দিল্লী (ভাৰত মণ্ডপম)
+B) Bengaluru / বেংগালুৰু
+C) Hyderabad / হায়দৰাবাদ
+D) Mumbai / মুম্বাই
 Ans: A
 
-17. What is the name of the scheme that provides encouraging financial assistance to graduate students of Assam preparing for competitive exams and interviews?
-
-প্ৰতিযোগিতামূলক পৰীক্ষা আৰু সাক্ষাৎকাৰৰ বাবে সাজু হোৱা অসমৰ স্নাতক ডিগ্ৰীধাৰী ছাত্ৰ-ছাত্ৰীক উদগনিমূলক বিত্তীয় সাহায্য আগবঢ়োৱা আঁচনিখনৰ নাম কি?
-A) Chief Minister's Jibon Prerana Scheme / মুখ্যমন্ত্ৰীৰ জীৱন প্ৰেৰণা আঁচনি
-B) Assam Yuva Bikash Scheme / অসম যুৱ বিকাশ আঁচনি
-C) Shiksha Setu Scheme / শিক্ষা সেতু আঁচনি
-D) Abhinandan Scheme / অভিনন্দন আঁচনি
+14. What were the three foundational 'Sutras' of the India AI Impact Summit 2026 held in February 2026?
+ফেব্ৰুৱাৰী ২০২৬-ত অনুষ্ঠিত ইণ্ডিয়া এ.আই. ইমপেক্ট ছামিট ২০২৬-ৰ তিনিটা মূল 'সূত্ৰ' কি আছিল?
+A) People, Planet, and Progress / পিপল, প্লেনেট আৰু প্ৰগ্ৰেছ (মানুহ, গ্ৰহ আৰু প্ৰগতি)
+B) Innovation, Inclusion, and Integrity / উদ্ভাৱন, অন্তৰ্ভুক্তি আৰু অখণ্ডতা
+C) Data, Compute, and Talent / ডাটা, কম্পিউট আৰু প্ৰতিভা
+D) Speed, Scale, and Security / গতি, পৰিসৰ আৰু নিৰাপত্তা
 Ans: A
 
-18. What is the main objective of Assam's 'Mukhya Mantri Lok Sevak Arogya Yojana'?
-
-অসমৰ 'মুখ্যমন্ত্ৰী লোক সেৱক আৰোগ্য যোজনা'ৰ মুখ্য উদ্দেশ্য কি?
-A) Health insurance for state government employees and pensioners / ৰাজ্য চৰকাৰৰ কৰ্মচাৰী আৰু পেঞ্চনাৰসকলৰ বাবে চিকিৎসা বীমা সেৱা
-B) Free medicines for school children / বিদ্যালয়ৰ শিশুসকলক বিনামূলীয়া ঔষধ যোগান
-C) Free health camps in rural areas / গ্ৰামাঞ্চলত বিনামূলীয়া স্বাস্থ্য শিবিৰ
-D) Mobile clinic vans / ভ্ৰাম্যমাণ চিকিৎসা সেৱা
+15. What was the name of the official declaration adopted at the conclusion of the India AI Impact Summit 2026 in February 2026?
+ফেব্ৰুৱাৰী ২০২৬-ত ইণ্ডিয়া এ.আই. ইমপেক্ট ছামিট ২০২৬-ৰ সামৰণিত গ্ৰহণ কৰা আনুষ্ঠানিক ঘোষণাপত্ৰখনৰ নাম কি আছিল?
+A) New Delhi Declaration on AI Impact / এ.আই. ইমপেক্ট সম্পৰ্কীয় নতুন দিল্লী ঘোষণাপত্ৰ
+B) Bharat AI Accord / ভাৰত এ.আই. চুক্তি
+C) Global South AI Charter / গ্ল'বেল ছাউথ এ.আই. চনদ
+D) Indraprastha AI Pact / ইন্দ্ৰপ্ৰস্থ এ.আই. চুক্তি
 Ans: A
 
-19. Which class of students are covered under the 'PM-POSHAN' scheme (formerly Mid-Day Meal)?
-
-'PM-POSHAN' আঁচনিৰ (পূৰ্বৰ মধ্যাহ্ন ভোজন) অধীনত কোন শ্ৰেণীৰ ছাত্ৰ-ছাত্ৰীক সামৰি লোৱা হয়?
-A) Primary and Upper Primary (Class 1 to 8) / প্ৰাথমিক আৰু উচ্চ প্ৰাথমিক (১ম ৰ পৰা ৮ম শ্ৰেণী)
-B) Pre-primary only / কেৱল প্ৰাক-প্ৰাথমিক
-C) Class 9 to 12 / ৯ম ৰ পৰা ১২ শ্ৰেণী
-D) College Students / মহাবিদ্যালয়ৰ ছাত্ৰ-ছাত্ৰী
+16. Which Indian sovereign AI foundational model suite built by a consortium led by IIT Bombay was showcased at the India AI Impact Summit in February 2026?
+ফেব্ৰুৱাৰী ২০২৬-ত ইণ্ডিয়া এ.আই. ইমপেক্ট ছামিটত প্ৰদৰ্শিত আই.আই.টি. বম্বেৰ নেতৃত্বত নিৰ্মিত ভাৰতৰ সাৰ্বভৌম এ.আই. মডেলটোৰ নাম কি?
+A) BharatGen / ভাৰতজেন (BharatGen)
+B) Krutrim-3 / কৃত্ৰিম-৩
+C) Airawat-LLM / ঐৰাৱত-এল.এল.এম.
+D) BhashaAI / ভাষা এ.আই.
 Ans: A
 
-20. What benefit is provided under the 'Abhinandan 2.0' scheme of the Government of Assam?
+17. Which Prime Minister's Office complex in New Delhi was inaugurated in February 2026 as part of the Central Vista redevelopment?
+চেণ্ট্ৰেল ভিষ্টা পুনৰ উন্নয়নৰ অংশ হিচাপে ২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত নতুন দিল্লীত কোনটো নতুন কাৰ্যালয় চৌহদ উদ্বোধন কৰা হৈছিল?
+A) Seva Teerth (Executive Enclave) / সেৱা তীৰ্থ
+B) Kartavya Bhavan-2 / কৰ্তব্য ভৱন-২
+C) Shakti Sadan / শক্তি সদন
+D) Bharat Kendra / ভাৰত কেন্দ্ৰ
+Ans: A
 
-অসম চৰকাৰৰ 'অভিনন্দন ২.০' আঁচনিৰ অধীনত কি সুবিধা প্ৰদান কৰা হয়?
-A) Subsidy on Education Loans taken for Higher Studies / উচ্চ শিক্ষাৰ বাবে লোৱা শিক্ষা ঋণৰ ওপৰত ৰেহাই (সাৱসিডি)
-B) Subsidy on Housing Loan / গৃহ ঋণৰ ওপৰত ৰেহাই
-C) Free laptops to PG students / স্নাতকোত্তৰ ছাত্ৰ-ছাত্ৰীক বিনামূলীয়া লেপটপ
-D) Grant for self-employment / আত্মসংস্থানৰ বাবে অনুদান
+18. Which city hosted the 39th Surajkund International Crafts Mela in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত ৩৯ সংখ্যক সূৰযকুণ্ড আন্তঃৰাষ্ট্ৰীয় হস্তশিল্প মেলা কোনখন চহৰত অনুষ্ঠিত হৈছিল?
+A) Faridabad, Haryana / ফৰিদাবাদ, হাৰিয়ানা
+B) Gurugram, Haryana / গুৰুগ্ৰাম, হাৰিয়ানা
+C) Jaipur, Rajasthan / জয়পুৰ, ৰাজস্থান
+D) Noida, Uttar Pradesh / নয়ডা, উত্তৰ প্ৰদেশ
+Ans: A
+
+19. Which two states were the Theme States of the 39th Surajkund International Crafts Mela in February 2026?
+ফেব্ৰুৱাৰী ২০২৬-ৰ ৩৯ সংখ্যক সূৰযকুণ্ড আন্তঃৰাষ্ট্ৰীয় হস্তশিল্প মেলাৰ থীম ৰাজ্য (Theme States) কোন দুখন আছিল?
+A) Uttar Pradesh and Meghalaya / উত্তৰ প্ৰদেশ আৰু মেঘালয়
+B) Odisha and Assam / ওড়িশা আৰু অসম
+C) Gujarat and Tripura / গুজৰাট আৰু ত্ৰিপুৰা
+D) Rajasthan and Sikkim / ৰাজস্থান আৰু ছিকিম
+Ans: A
+
+20. Which Indian state passed a landmark Uniform Civil Code (UCC) amendment or became the first to implement state-wide digital land registration reforms in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰী মাহত কোনখন ৰাজ্যই ৰাজ্যজুৰি 'সমান নাগৰিক সংহিতা' (UCC) কাৰ্যকৰীকৰণৰ প্ৰথম বাৰ্ষিকীৰ পিছত নতুন সংশোধনী গৃহীত কৰিছিল?
+A) Uttarakhand / উত্তৰাখণ্ড
+B) Gujarat / গুজৰাট
+C) Assam / অসম
+D) Himachal Pradesh / হিমাচল প্ৰদেশ
 Ans: A

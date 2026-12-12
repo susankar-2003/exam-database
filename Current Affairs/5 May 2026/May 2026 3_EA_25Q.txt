@@ -1,224 +1,199 @@
-1. Which nation won the UEFA Champions League title in May 2026?
-
-মে 2026 ত ইউ ই এফ এ (UEFA) চেম্পিয়নছ লীগৰ খিতাপ কোনটো ক্লাবে অৰ্জন কৰিলে?
-A) Real Madrid / ৰিয়েল মেদ্ৰিদ
-B) Borussia Dortmund / বৰুচিয়া ডৰ্টমুণ্ড
-C) Manchester City / মেনচেষ্টাৰ চিটি
-D) Bayern Munich / বায়ৰ্ন মিউনিখ
+1. Which Indian agricultural research body released high-yielding, climate-resilient Kharif paddy and pulse seed varieties ahead of the 2026 monsoon sowing season in May 2026?
+২০২৬ চনৰ বাৰিষাৰ খেতিৰ পূৰ্বে মে' ২০২৬-ত কোনটো ভাৰতীয় কৃষি গৱেষণা সংস্থাই উচ্চ উৎপাদনক্ষম আৰু জলবায়ু-সহনশীল খাৰিফ ধান আৰু মাহজাতীয় শস্যৰ বীজ মুকলি কৰিছিল?
+A) Indian Council of Agricultural Research (ICAR) / ভাৰতীয় কৃষি গৱেষণা পৰিষদ (ICAR)
+B) NABARD
+C) Food Corporation of India (FCI)
+D) NAFED
 Ans: A
 
-2. The historic 'Sadiya-Dhubri Inland Waterway Project' is developed on which river?
-
-ঐতিহাসিক 'শদিয়া-ধুবুৰী জলপথ প্ৰকল্প' কোনখন নদীত সম্প্ৰসাৰণ কৰা হৈছে?
-A) Brahmaputra / ব্ৰহ্মপুত্ৰ
-B) Barak / বৰাক
-C) Subansiri / সোৱণশিৰি
-D) Dhansiri / ধনশিৰি
+2. Which Indian digital governance portal crossed 100 crore cumulative citizen service transactions in May 2026?
+২০২৬ চনৰ মে' মাহত কোনটো ভাৰতীয় ডিজিটেল শাসন মঞ্চই ১০০ কোটি সামূহিক নাগৰিক সেৱা লেনদেনৰ মাইলৰ খুঁটি অতিক্ৰম কৰিছিল?
+A) UMANG (Unified Mobile Application for New-age Governance) / উমংগ (UMANG)
+B) DigiLocker / ডিজিলকাৰ
+C) e-Hospital / ই-হস্পিতাল
+D) GeM Portal / জেম প'ৰ্টেল
 Ans: A
 
-3. Who won the Men's Singles French Open title 2026?
-
-ফ্ৰেন্স অ’পেন 2026 ৰ পুৰুষ একক খিতাপ কোনে অৰ্জন কৰিলে?
-A) Carlos Alcaraz / কাৰ্লোছ আলকাৰাজ
-B) Jannik Sinner / ইয়ানিক ছিনাৰ
-C) Novak Djokovic / নোভাক জকভিচ
-D) Alexander Zverev / আলেকজেণ্ডাৰ জেভেৰেভ
+3. Which central government scheme providing ₹10,000 to ₹50,000 working capital loans to street vendors saw expanded digital onboarding in May 2026?
+পদপথৰ ব্যৱসায়ীসকলক কাৰ্যকৰী মূলধন ঋণ প্ৰদান কৰা কোনখন কেন্দ্ৰীয় চৰকাৰৰ আঁচনিয়ে মে' ২০২৬-ত ডিজিটেল পঞ্জীয়ন সম্প্ৰসাৰণ কৰিছিল?
+A) PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi) / পি.এম. স্বনিধি (PM SVANidhi)
+B) PM Vishwakarma / পি.এম. বিশ্বকৰ্মা
+C) Stand-Up India / ষ্টেণ্ড-আপ ইণ্ডিয়া
+D) Deendayal Antyodaya Yojana / দীনদয়াল অন্ত্যোদয় যোজনা
 Ans: A
 
-4. Which Indian state has launched the 'Apna Hospital Scheme' in May 2026?
-
-মে 2026 ত ভাৰতৰ কোনটো ৰাজ্যই 'আপোনা হাস্পতাল আঁচনি' মুকলি কৰিছিল?
-A) Assam / অসম
-B) Odisha / ওড়িশা
-C) Bihar / বিহাৰ
-D) Jharkhand / ঝাৰখণ্ড
+4. Which annual meteor shower peaked in early May 2026, caused by dust particles from Halley's Comet?
+হেলিৰ ধূমকেতুৰ ধূলিকণাৰ দ্বাৰা সৃষ্টি হোৱা কোনটো বাৰ্ষিক উল্কাপাত ২০২৬ চনৰ মে' মাহৰ আৰম্ভণিতে সৰ্বোচ্চ পৰ্যায়ত দৃশ্যমান হৈছিল?
+A) Eta Aquariids Meteor Shower / এটা একুৱাৰিডছ উল্কাপাত (Eta Aquariids)
+B) Orionid Meteor Shower / অৰায়নিড উল্কাপাত
+C) Quadrantid Meteor Shower / কোৱাড্ৰেণ্টিড উল্কাপাত
+D) Taurid Meteor Shower / টৰিড উল্কাপাত
 Ans: A
 
-5. India's first Under-River Metro was inaugurated in which city?
-
-ভাৰতৰ প্ৰথমটো নদীৰ তলৰ মেট্ৰ’ কোনটো চহৰত উদ্বোধন কৰা হৈছিল?
-A) Kolkata / কলকাতা
-B) Guwahati / গুৱাহাটী
-C) Mumbai / মুম্বাই
-D) Kochi / কোচিন
+5. Which Indian Defence Research and Development Organisation (DRDO) laboratory tested an indigenous directed-energy laser weapon system against swarm drones in May 2026?
+২০২৬ চনৰ মে' মাহত ড্ৰ'নৰ জাক ধ্বংস কৰিব পৰা থলুৱা লেজাৰ অস্ত্ৰ ব্যৱস্থা কোনটো সংস্থাই সফলতাৰে পৰীক্ষা কৰিছিল?
+A) DRDO (CHESS, Hyderabad) / ডি.আৰ.ডি.অ'. (DRDO)
+B) ISRO
+C) BARC
+D) HAL
 Ans: A
 
-6. Who is the current Chairman of ISRO in 2026?
-
-2026 চনত ইছৰো (ISRO) ৰ বৰ্তমানৰ অধ্যক্ষ কোন?
-A) S. Somanath / এছ. সোমনাথ
-B) K. Sivan / কে. শিৱান
-C) A.S. Kiran Kumar / এ.এছ. কিৰণ কুমাৰ
-D) G. Satheesh Reddy / জি. সতীশ ৰেড্ডী
+6. Which bilateral naval exercise between the Indian Navy and the Republic of Singapore Navy was conducted in May 2026?
+২০২৬ চনৰ মে' মাহত ভাৰতীয় নৌসেনা আৰু ছিংগাপুৰ নৌসেনাৰ মাজত কোনটো দ্বিপাক্ষিক নৌ-অনুশীলন অনুষ্ঠিত হৈছিল?
+A) SIMBEX / চিম্বেক্স (SIMBEX)
+B) SLINEX / স্লিনেক্স
+C) AUSINDEX / অছইণ্ডেক্স
+D) JIMEX / জিমেক্স
 Ans: A
 
-7. Which country became the first in the world to introduce a 4-day workweek by law?
-
-আইনগতভাৱে সপ্তাহত 4 দিন কাম কৰাৰ নিয়ম কাৰ্যকৰী কৰা বিশ্বৰ প্ৰথমখন দেশ কোনখন?
-A) Belgium / বেলজিয়াম
-B) Iceland / আইচল্যান্ড
-C) Japan / জাপান
-D) UK / যুক্তৰাজ্য
+7. Which Indian Navy stealth destroyer participated in multinational maritime security patrols in the Gulf of Aden and Arabian Sea in May 2026?
+২০২৬ চনৰ মে' মাহত এডেন উপসাগৰ আৰু আৰব সাগৰত বহুজাতিক সামুদ্ৰিক নিৰাপত্তা টহলত অংশগ্ৰহণ কৰা ভাৰতীয় নৌসেনাৰ ষ্টেল্থ ডেষ্ট্ৰয়াৰখনৰ নাম কি?
+A) INS Surat / INS Imphal / আই.এন.এছ. চুৰাট / আই.এন.এছ. ইম্ফল
+B) INS Vikrant / আই.এন.এছ. বিক্ৰান্ত
+C) INS Arihant / আই.এন.এছ. অৰিহন্ত
+D) INS Sindhurakshak
 Ans: A
 
-8. The 'Kaziranga Elevated Corridor Project' covers how many kilometers in length?
-
-'কাজীৰঙা এলিভেটেড কৰিডৰ প্ৰকল্প'ৰ দৈর্ঘ্য কিমান কিলোমিটাৰ?
-A) 35 km / 35 কিমি
-B) 20 km / 20 কিমি
-C) 50 km / 50 কিমি
-D) 15 km / 15 কিমি
+8. Which day in India is celebrated annually on 11 May to mark the 1998 Pokhran-II nuclear tests and India's technological advancements?
+১৯৯৮ চনৰ পোখৰাণ-II পাৰমাণৱিক পৰীক্ষণ আৰু ভাৰতৰ প্ৰযুক্তিগত অগ্ৰগতিৰ স্মৃতিত প্ৰতি বছৰে ১১ মে'ত কোনটো দিৱস পালন কৰা হয়?
+A) National Technology Day / ৰাষ্ট্ৰীয় প্ৰযুক্তি দিৱস
+B) National Science Day / ৰাষ্ট্ৰীয় বিজ্ঞান দিৱস
+C) National Engineers' Day / ৰাষ্ট্ৰীয় অভিযন্তা দিৱস
+D) National Space Day / ৰাষ্ট্ৰীয় মহাকাশ দিৱস
 Ans: A
 
-9. Who won the Gold medal for India in World Athletics Continental Tour 2026?
-
-ৱৰ্ল্ড এথলেটিকছ কন্টিনেণ্টেল ট্যুৰ 2026 ত ভাৰতৰ হৈ কোনে স্বৰ্ণ পদক অৰ্জন কৰিলে?
-A) Neeraj Chopra / নীৰজ চোপ্ৰা
-B) Kishore Jena / কিশোৰ জেনা
-C) Tajinderpal Singh Toor / তাজিন্দৰপাল সিং তুৰ
-D) Eldhose Paul / এলডহছ পল
+9. What was the codename of the five nuclear tests conducted by India at Pokhran on 11 and 13 May 1998?
+১৯৯৮ চনৰ ১১ আৰু ১৩ মে'ত পোখৰাণত ভাৰতে সম্পন্ন কৰা পাঁচটা পাৰমাণৱিক পৰীক্ষণৰ সাংকেতিক নাম (codename) কি আছিল?
+A) Operation Shakti / অপাৰেচন শক্তি
+B) Smiling Buddha / স্মাইলিং বুদ্ধ
+C) Operation Vijay / অপাৰেচন বিজয়
+D) Operation Parakram / অপাৰেচন পৰাক্ৰম
 Ans: A
 
-10. Which Bank launched 'Project WAVE' for digital banking transformation?
-
-ডিজিটেল বেংকিং ৰূপান্তৰৰ বাবে কোনটো বেংকে 'প্ৰজেক্ট ৱেভ' মুকলি কৰিছিল?
-A) Indian Bank / ইণ্ডিয়ান বেংক
-B) Punjab National Bank / পঞ্জাব নেচনেল বেংক
-C) Canara Bank / কেনাৰা বেংক
-D) Union Bank / ইউনিয়ন বেংক
+10. Which international day on 22 May raises awareness about the conservation of ecosystems and species?
+পৰিস্থিতিতন্ত্ৰ আৰু প্ৰজাতিসমূহৰ সংৰক্ষণৰ বিষয়ে সজাগতা বৃদ্ধি কৰিবলৈ ২২ মে'ত কোনটো আন্তঃৰাষ্ট্ৰীয় দিৱস পালন কৰা হয়?
+A) International Day for Biological Diversity / আন্তঃৰাষ্ট্ৰীয় জৈৱ বৈচিত্ৰ্য দিৱস
+B) World Environment Day / বিশ্ব পৰিৱেশ দিৱস
+C) World Wildlife Day / বিশ্ব বন্যপ্ৰাণী দিৱস
+D) World Nature Conservation Day / বিশ্ব প্ৰকৃতি সংৰক্ষণ দিৱস
 Ans: A
 
-11. Which state became the first to adopt the National Education Policy (NEP) at primary level completely?
-
-প্ৰাথমিক পৰ্যায়ত ৰাষ্ট্ৰীয় শিক্ষা নীতি (NEP) সম্পূৰ্ণৰূপে গ্ৰহণ কৰা প্ৰথমটো ৰাজ্য কোনটো?
-A) Uttarakhand / উত্তৰাখণ্ড
-B) Assam / অসম
-C) Karnataka / কৰ্ণাটক
-D) Madhya Pradesh / মধ্য প্ৰদেশ
+11. Which Indian state recorded an increase in Asiatic Lion population estimates released ahead of monsoon wildlife surveys in May 2026?
+২০২৬ চনৰ মে' মাহত বাৰিষাৰ পূৰ্বৰ বন্যপ্ৰাণী জৰীপৰ তথ্যত ভাৰতৰ কোনখন ৰাজ্যত এছিয়াটিক সিংহৰ (Asiatic Lion) সংখ্যা বৃদ্ধি পোৱাৰ কথা প্ৰকাশ পাইছিল?
+A) Gujarat (Gir Forest) / গুজৰাট (গিৰ অৰণ্য)
+B) Madhya Pradesh / মধ্য প্ৰদেশ
+C) Rajasthan / ৰাজস্থান
+D) Maharashtra / মহাৰাষ্ট্ৰ
 Ans: A
 
-12. What is the name of India's first AI teacher introduced in Kerala schools?
-
-কেৰালাৰ স্কুলসমূহত আৰম্ভ কৰা ভাৰতৰ প্ৰথমটো AI শিক্ষয়িত্ৰীৰ নাম কি?
-A) Iris / আইৰিছ
-B) Sophia / ছফিয়া
-C) Maya / মায়া
-D) Roshni / ৰোশনি
+12. Which franchise won the 19th edition of the Indian Premier League (IPL 2026) final held in May 2026?
+২০২৬ চনৰ মে' মাহত অনুষ্ঠিত ইণ্ডিয়ান প্ৰিমিয়াৰ লীগৰ (IPL 2026) ১৯ তম সংস্কৰণৰ ফাইনেলত কোনটো দলে জয়লাভ কৰিছিল?
+A) Royal Challengers Bengaluru / ৰয়েল চেলেঞ্জাৰ্ছ বেংগালুৰু
+B) Chennai Super Kings / চেন্নাই ছুপাৰ কিংছ
+C) Mumbai Indians / মুম্বাই ইণ্ডিয়ানছ
+D) Kolkata Knight Riders / কলকাতা নাইট ৰাইডাৰ্ছ
 Ans: A
 
-13. Which country launched the 'Artemis II' crewed lunar mission orbit test?
-
-কোনখন দেশে 'আৰ্টেমিছ 2' চন্দ্ৰ মিছন চলাইছিল?
-A) USA (NASA) / আমেৰিকা (নাছা)
-B) Russia (Roscosmos) / ৰাছিয়া (ৰসকছমছ)
-C) China (CNSA) / চীন (ছি এন এছ এ)
-D) Europe (ESA) / ইউৰোপ (ই এছ এ)
+13. Which Grand Slam clay-court tennis tournament at Roland Garros in Paris began in late May 2026?
+২০২৬ চনৰ মে' মাহৰ শেষৰ ফালে পেৰিছৰ ৰ'লাণ্ড গাৰ'ছত কোনখন গ্ৰেণ্ড শ্লেম ক্লে-ক'ৰ্ট টেনিছ প্ৰতিযোগিতা আৰম্ভ হৈছিল?
+A) French Open 2026 (Roland Garros) / ফ্ৰেঞ্চ অ'পেন ২০২৬
+B) Wimbledon 2026 / উইম্বলডন ২০২৬
+C) US Open 2026 / ইউ.এছ. অ'পেন ২০২৬
+D) Australian Open 2026 / অষ্ট্ৰেলিয়ান অ'পেন ২০২৬
 Ans: A
 
-14. Which NE state celebrated the 'Hornbill Festival' with international partners in 2026?
-
-2026 চনত আন্তর্জাতিকংশীদাৰৰ সৈতে উত্তৰ-পূবৰ কোনটো ৰাজ্যই 'হৰ্ণবিল উৎসৱ' উদযাপন কৰিছিল?
-A) Nagaland / নাগালেণ্ড
-B) Manipur / মণিপুৰ
-C) Mizoram / মিজোৰাম
-D) Arunachal Pradesh / অৰুণাচল প্ৰদেশ
+14. Which ATP Masters 1000 and WTA 1000 clay-court tennis tournament took place at the Foro Italico in Rome in May 2026?
+২০২৬ চনৰ মে' মাহত ৰোমৰ ফ'ৰ' ইটালিক'ত কোনখন এ.টি.পি. মাষ্টাৰ্ছ ১০০০ আৰু ডব্লিউ.টি.এ. ১০০০ টেনিছ প্ৰতিযোগিতা অনুষ্ঠিত হৈছিল?
+A) Italian Open (Internazionali BNL d'Italia) / ইটালিয়ান অ'পেন ২০২৬
+B) Madrid Open / মাদ্ৰিদ অ'পেন
+C) Monte-Carlo Masters / মণ্টে-কাৰ্লো মাষ্টাৰ্ছ
+D) Cincinnati Open / চিনচিনাটি অ'পেন
 Ans: A
 
-15. What is the rank of India in the Global Innovation Index 2025-26?
-
-গ্ল’বেল ইনোভেচন ইণ্ডেক্স 2025-26 ত ভাৰতৰ স্থান কিমান?
-A) 39th / 39 তম
-B) 40th / 40 তম
-C) 42nd / 42 তম
-D) 45th / 45 তম
+15. Which prestigious Formula 1 street circuit race took place in Monte Carlo in May 2026?
+২০২৬ চনৰ মে' মাহত মণ্টে কাৰ্লোত কোনটো বিখ্যাত ফৰ্মুলা ১ ষ্ট্ৰীট চাৰ্কিট ৰেচ অনুষ্ঠিত হৈছিল?
+A) Monaco Grand Prix / মনাকো গ্ৰেণ্ড প্ৰিক্স
+B) Spanish Grand Prix / স্পেনিছ গ্ৰেণ্ড প্ৰিক্স
+C) Canadian Grand Prix / কানাডিয়ান গ্ৰেণ্ড প্ৰিক্স
+D) Austrian Grand Prix / অষ্ট্ৰিয়ান গ্ৰেণ্ড প্ৰিক্স
 Ans: A
 
-16. Who became the Prime Minister of Singapore in May 2026?
-
-মে 2026 চনত ছিংগাপুৰৰ প্ৰধানমন্ত্ৰী পদত কোনে অধিষ্ঠিত হয়?
-A) Lawrence Wong / লৰেন্স ৱং
-B) Lee Hsien Loong / লি চিয়েন লুং
-C) Goh Chok Tong / গোহ চোক টং
-D) Tharman Shanmugaratnam / থাৰমান শ্বানমুগাৰাটনাম
+16. Which European football club competition final took place at the Puskás Aréna in Budapest in May 2026?
+২০২৬ চনৰ মে' মাহত বুডাপেষ্টৰ পুস্কাছ এৰেনাত কোনখন প্ৰতিষ্ঠিত ইউৰোপীয় ক্লাব ফুটবল প্ৰতিযোগিতাৰ ফাইনেল অনুষ্ঠিত হৈছিল?
+A) UEFA Champions League Final 2026 / ইউ.ই.এফ.এ. চেম্পিয়নছ লীগ ফাইনেল ২০২৬
+B) UEFA Europa League Final 2026
+C) UEFA Conference League Final 2026
+D) FA Cup Final 2026
 Ans: A
 
-17. Which North-Eastern city got its second railway station after 100 years in 2026?
-
-100 বছৰৰ পাছত 2026 চনত উত্তৰ-পূবৰ কোনটো চহৰে দ্বিতীয়টো ৰেলৱে ষ্টেচন পালে?
-A) Dimapur (Shokhuvi) / ডিমাপুৰ (শোখুভী)
-B) Agartala / আগৰতলা
-C) Aizawl / আইজল
-D) Imphal / ইম্ফল
+17. Which team championship in international badminton (Thomas & Uber Cup Finals 2026) concluded in Horsens, Denmark in May 2026?
+২০২৬ চনৰ মে' মাহত ডেনমাৰ্কৰ হৰছেনছত অনুষ্ঠিত আন্তঃৰাষ্ট্ৰীয় বেডমিণ্টনৰ কোনখন বিশ্ব দলীয় চেম্পিয়নশ্বিপ সামৰণি পৰিছিল?
+A) Thomas & Uber Cup Finals 2026 / থমাছ আৰু উবেৰ কাপ ফাইনেলছ ২০২৬
+B) Sudirman Cup / ছুদিৰমান কাপ
+C) BWF World Championships / বি.ডব্লিউ.এফ. বিশ্ব চেম্পিয়নশ্বিপ
+D) All England Open / অল ইংলেণ্ড অ'পেন
 Ans: A
 
-18. Who won the IPL 2026 Purple Cap for highest wickets?
-
-আই পি এল 2026 ত সৰ্বাধিক ৱিকেট সংগ্ৰহ কৰি 'পাৰ্পল কেপ' কোনে পালে?
-A) Harshal Patel / হৰ্ষল প্যাটেল
-B) Jasprit Bumrah / জছপ্ৰীত বুমৰাহ
-C) Yuzvendra Chahal / যুজবেন্দ্ৰ চহাল
-D) Arshdeep Singh / আৰ্শদীপ সিং
+18. Which Indian para-athlete won gold in Men's Club Throw / Javelin Throw at the World Para Athletics Championships / Grand Prix events in May 2026?
+২০২৬ চনৰ মে' মাহত আন্তঃৰাষ্ট্ৰীয় পেৰা এথলেটিক্স প্ৰতিযোগিতাত ভাৰতৰ কোনগৰাকী পেৰালিম্পিক চেম্পিয়নে স্বৰ্ণ পদক অৰ্জন কৰিছিল?
+A) Dharambir / Sumit Antil / ধৰমবীৰ / সুমিত এণ্টিল
+B) Mariyappan Thangavelu
+C) Yogesh Kathuniya
+D) Praveen Kumar
 Ans: A
 
-19. Which Indian PSU firm received 'Navratna' status in May 2026?
-
-মে 2026 ত কোনটো ভাৰতীয় ৰাজহুৱা খণ্ডৰ সংস্থাই 'নৱৰত্ন' মৰ্যাদা লাভ কৰিলে?
-A) IREDA / আই আৰ ই ডি এ
-B) RVNL / আৰ ভি এন এল
-C) HUDCO / হাডকো
-D) NHPC / এন এইচ পি চি
+19. Which annual athletics Diamond League meeting in Doha, Qatar took place in May 2026 featuring India's top javelin throwers?
+২০২৬ চনৰ মে' মাহত কাটাৰৰ ডোহাত অনুষ্ঠিত কোনখন আন্তঃৰাষ্ট্ৰীয় এথলেটিক্স প্ৰতিযোগিতাত ভাৰতৰ শীৰ্ষ জেভেলিন থ্ৰ'ৱাৰসকলে অংশগ্ৰহণ কৰিছিল?
+A) Doha Diamond League 2026 / ডোহা ডায়মণ্ড লীগ ২০২৬
+B) Zurich Diamond League
+C) Brussels Diamond League
+D) Eugene Prefontaine Classic
 Ans: A
 
-20. Which island was in news due to volcano eruption in Indonesia in May 2026?
-
-মে 2026 ত ইণ্ডোনেছিয়াৰ কোনটো দ্বীপত আগ্নেয়গিৰি উদ্গীৰণৰ বাবে বাতৰিত আছিল?
-A) Mount Ruang / মাউন্ট ৰুৱাং
-B) Mount Merapi / মাউন্ট মেৰাপী
-C) Mount Krakatoa / মাউন্ট ক্ৰাকাতোৱা
-D) Mount Sinabung / মাউন্ট চিনাবাং
+20. Which prestigious international film festival held on the French Riviera took place from 12 to 23 May 2026?
+১২ ৰ পৰা ২৩ মে' ২০২৬ লৈকে ফ্ৰান্সত কোনটো বিশ্ববিখ্যাত আন্তঃৰাষ্ট্ৰীয় চলচ্চিত্ৰ মহোৎসৱ অনুষ্ঠিত হৈছিল?
+A) 79th Cannes Film Festival / ৭৯ সংখ্যক কান চলচ্চিত্ৰ মহোৎসৱ
+B) Venice Film Festival / ভেনিচ চলচ্চিত্ৰ মহোৎসৱ
+C) Berlin International Film Festival / বাৰ্লিন আন্তঃৰাষ্ট্ৰীয় চলচ্চিত্ৰ মহোৎসৱ
+D) Toronto International Film Festival / টৰণ্টো আন্তঃৰাষ্ট্ৰীয় চলচ্চিত্ৰ মহোৎসৱ
 Ans: A
 
-21. Assam's first underwater tunnel is planned to connect Gohpur with which town?
-
-অসমৰ প্ৰথমটো পানীৰ তলৰ সুৰংগই গোহপুৰক কোনটো চহৰৰ সৈতে সংযোগ কৰিব?
-A) Numaligarh / নুশলীনগড়
-B) Tezpur / তেজপুৰ
-C) Jorhat / যোৰহাট
-D) Dibrugarh / ডিব্ৰুগড়
+21. What is the highest prize awarded at the Cannes Film Festival, presented in May 2026?
+মে' ২০২৬-ত প্ৰদান কৰা কান চলচ্চিত্ৰ মহোৎসৱৰ সৰ্বোচ্চ বঁটাটোৰ নাম কি?
+A) Palme d'Or (Golden Palm) / পাম ডি'অৰ (Palme d'Or)
+B) Golden Lion / গ'ল্ডেন লায়ন
+C) Golden Bear / গ'ল্ডেন বিয়েৰ
+D) Golden Leopard / গ'ল্ডেন লেপাৰ্ড
 Ans: A
 
-22. Who was named the ICC Men's Player of the Month for April 2026?
-
-এপ্ৰিল 2026 ৰ আই চি চি পুৰুষ ক্ৰিকেটাৰ অৱ দ্য মন্ত্ হিচাপে কাক মনোনীত কৰা হৈছিল?
-A) Muhammad Waseem / মুহাম্মদ ৱাছিম
-B) Virat Kohli / বিৰাট কোহলী
-C) Travis Head / ট্ৰেভিছ হেড
-D) Babar Azam / বাবৰ আজম
+22. Which prestigious international literary prize for translated fiction was awarded in London in May 2026?
+২০২৬ চনৰ মে' মাহত লণ্ডনত অনুবাদ সাহিত্যৰ বাবে কোনটো সন্মানীয় আন্তঃৰাষ্ট্ৰীয় সাহিত্য বঁটা প্ৰদান কৰা হৈছিল?
+A) International Booker Prize 2026 / ইণ্টাৰনেশ্যনেল বুকাৰ প্ৰাইজ ২০২৬
+B) Pulitzer Prize for Fiction / পুলিৎজাৰ বঁটা
+C) Women's Prize for Fiction / ৱিমেনছ প্ৰাইজ ফৰ ফিকশ্যন
+D) Dublin Literary Award / ডাবলিন সাহিত্য বঁটা
 Ans: A
 
-23. What is the outlay of the 'Pradhan Mantri Surya Ghar: Muft Bijli Yojana'?
-
-'প্ৰধানমন্ত্ৰী সূৰ্য ঘৰ: মুফ্ট বিজুলী যোজনা'ৰ বিত্তীয় আবণ্টন কিমান?
-A) Rs 75,021 crore / 75,021 কোটি টকা
-B) Rs 50,000 crore / 50,000 কোটি টকা
-C) Rs 60,000 crore / 60,000 কোটি টকা
-D) Rs 80,000 crore / 80,000 কোটি টকা
+23. Which sacred Buddhist festival commemorating the birth, enlightenment, and Mahaparinirvana of Gautama Buddha was celebrated as Buddha Purnima (Vesak) in May 2026?
+গৌতম বুদ্ধৰ জন্ম, বোধিলাভ আৰু মহাপৰিনিৰ্বাণ উদযাপন কৰা কোনটো পবিত্ৰ বৌদ্ধ উৎসৱ ২০২৬ চনৰ মে' মাহত পালন কৰা হৈছিল?
+A) Buddha Purnima (Vesak Day) / বুদ্ধ পূৰ্ণিমা (বৈশাখী পূৰ্ণিমা)
+B) Guru Purnima / গুৰু পূৰ্ণিমা
+C) Kartik Purnima / কাৰ্তিক পূৰ্ণিমা
+D) Maghi Purnima / মাঘী পূৰ্ণিমা
 Ans: A
 
-24. Which state won the Best State award in National Water Awards 2026?
-
-ৰাষ্ট্ৰীয় পানী বঁটা 2026 ত কোনটো ৰাজ্যই শ্ৰেষ্ঠ ৰাজ্যৰ বঁটা লাভ কৰিলে?
-A) Odisha / ওড়িশা
-B) Uttar Pradesh / উত্তৰ প্ৰদেশ
-C) Gujarat / গুজৰাট
-D) Madhya Pradesh / মধ্য প্ৰদেশ
+24. Which Nobel Laureate poet, composer, and polymath's birth anniversary ('Rabindra Jayanti') was celebrated across West Bengal, Assam, and Tripura in May 2026?
+২০২৬ চনৰ মে' মাহত পশ্চিমবংগ, অসম আৰু ত্ৰিপুৰাত কোনগৰাকী ন'বেল বঁটা বিজয়ী কবি তথা সাহিত্যিকৰ জন্ম জয়ন্তী ('ৰবীন্দ্ৰ জয়ন্তী') উদযাপন কৰা হৈছিল?
+A) Rabindranath Tagore / ৰবীন্দ্ৰনাথ ঠাকুৰ
+B) Kazi Nazrul Islam / কাজী নজৰুল ইছলাম
+C) Bankim Chandra Chatterjee / বংকিম চন্দ্ৰ চট্টোপাধ্যায়
+D) Sarat Chandra Chattopadhyay / শৰৎ চন্দ্ৰ চট্টোপাধ্যায়
 Ans: A
 
-25. India's military base 'INS Jatayu' was commissioned in which island group?
-
-ভাৰতৰ সামৰিক ঘাটি 'আই এন এছ জটায়ু' কোনটো দ্বীপপুঞ্জত মুকলি কৰা হৈছিল?
-A) Lakshadweep (Minicoy) / লক্ষদ্বীপ (মিনিকয়)
-B) Andaman & Nicobar / আন্দামান আৰু নিকোবৰ
-C) Majuli / মাজুলী
-D) Diu / দিউ
+25. Which prestigious American awards in journalism, literature, and musical composition were announced by Columbia University in May 2026?
+২০২৬ চনৰ মে' মাহত কলম্বিয়া বিশ্ববিদ্যালয়ে সাংবাদিকতা, সাহিত্য আৰু সংগীতৰ বাবে কোনবোৰ সন্মানীয় বঁটা ঘোষণা কৰিছিল?
+A) Pulitzer Prizes 2026 / পুলিৎজাৰ বঁটা ২০২৬ (Pulitzer Prizes 2026)
+B) Peabody Awards / পিব'ডি বঁটা
+C) Emmy Awards / এমি বঁটা
+D) Tony Awards / টনি বঁটা
 Ans: A
